@@ -1,0 +1,9 @@
+event,station,municipality,observed_IPMA_kmh,municipal_assigned_grid_max_kmh,grid_minus_station_kmh,grid_id
+Jan,Ansiao,Ansião,172.4,115.2,-57.2,G065
+Jan,Leiria / Aerodromo,Leiria,156.2,122.4,-33.79999999999998,G058
+Jan,Castelo Branco,Castelo Branco,136.8,91.8,-45.000000000000014,G063
+Jan,Tomar / Vale Donas,Tomar,132.8,103.3,-29.500000000000014,G053
+Nov,Foia,Monchique,123.5,84.2,-39.3,G001
+Nov,Cabo da Roca,Sintra,114.5,64.4,-50.099999999999994,G026
+Nov,Loule / Cavalos do Caldeirao,Loulé,108.4,82.8,-25.60000000000001,G003
+Nov,Pampilhosa da Serra,Pampilhosa da Serra,98.3,79.2,-19.099999999999994,G067

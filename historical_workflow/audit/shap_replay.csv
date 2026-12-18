@@ -1,0 +1,6 @@
+file,rows,max_abs_numeric_difference,pass
+background_sensitivity.csv,24,0.0,True
+daily_group_shapley.csv,712,0.0,True
+focal_days.csv,32,0.0,True
+mean_absolute_attributions.csv,48,0.0,True
+phase_summary.csv,48,0.0,True

@@ -1,0 +1,37 @@
+{
+  "primary_model": {
+    "solar": "rad_linear",
+    "wind": "mean_linear"
+  },
+  "n_days": 48,
+  "historical_days": 36,
+  "test_days": 12,
+  "max_abs_balance_residual_gwh": 1,
+  "balance_zero_days": 33,
+  "grid_weights_mw": {
+    "Wind": 5861.627999999999,
+    "Solar PV": 6836.432
+  },
+  "max_e3_differences": {
+    "rain": 3.552713678800501e-15,
+    "rad": 7.105427357601002e-15,
+    "wind": 0.0004607046070468357,
+    "gust": 0.0
+  },
+  "input_sha256": {
+    "grid_weights.csv": "0424323c052e77471ee16f48a13dc25eed4052558757ca34a6a96de296dcb3ee",
+    "weather_group1.csv": "846db6473897550d447620e9f26cc975ea3052e4190f949974fec12c6d29f909",
+    "weather_group0.csv": "925548d9785b22dd55ea6a389dc48001b794b446baad29b2a06ebd3ca5a24869",
+    "ren_capacity.csv": "447d744628a5bba5f3cf71423f7906db7e735ee6f1a4f64d2619ef37a898d71c",
+    "ren_daily.csv": "fa1094b3e09496336d512e0467c2431702ee6c9b90ed34bd071f478bc7bf2aa7",
+    "e3_window_aggregates.csv": "6d59601013d9de1b039b015266e0e8e78915dc9a0a6e4a0610c00296c68d2cc4",
+    "weather_group2.csv": "7f9017cb14dc948993202d16774bccd5efd17750acc55814195a16c067ae8418"
+  },
+  "limitations": [
+    "Only 36 historical days in six non-contiguous seasonal windows, not a continuous annual sample.",
+    "Fixed ex-post DGEG 2025 location weights as proxy; REN monthly capacity is a different inventory/scope. Retrospective diagnostics only.",
+    "Weather observed/reanalyzed, not ex ante forecast. Out-of-range and omitted-year sensitivities not probabilistic confidence bands.",
+    "Daily 10m winds cannot identify cut-out or damage at hub height. Hydro generation not modeled from contemporaneous rain; catchments/inflows/storage and dispatch necessary.",
+    "Daily GWh rounded; no causal or statistical significance claims."
+  ]
+}

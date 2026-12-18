@@ -1,0 +1,10 @@
+{
+  "archive_member": "E_REDES_Data_Kit/coleta_real/coleta_20261114T130141Z_7be2ea/3-consumos-faturados-por-municipio-ultimos-10-anos/dados.csv",
+  "sha256": "a33adc89a735be3c7b69272e4380adc7891adf13188c1e4697a11b3665607d3f",
+  "bytes": 31531598,
+  "rows": 310745,
+  "collected_at_utc": "2026-11-14T13:02:34.600089+00:00",
+  "data_modified_utc": "2026-11-10T15:49:26+00:00",
+  "license": "CC BY 4.0",
+  "url": "https://e-redes.opendatasoft.com/api/explore/v2.1/catalog/datasets/3-consumos-faturados-por-municipio-ultimos-10-anos/exports/csv?limit=-1&delimiter=%3B&use_labels=false&with_bom=true"
+}

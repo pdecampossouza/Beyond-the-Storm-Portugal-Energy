@@ -1,0 +1,20 @@
+# Beyond the Storm - E2b: municipal electricity consumption
+
+Executed 2026-12-14. Source: E-REDES Open Data, monthly billed active electricity by municipality/parish/voltage, snapshot 14 November 2026, recovered from the original OneDrive archive sent by Paulo to Pedro on 14 November (subject: Consegui baixar os dados de consumo..). Dataset ID: `3-consumos-faturados-por-municipio-ultimos-10-anos`. Portal: https://e-redes.opendatasoft.com/explore/dataset/3-consumos-faturados-por-municipio-ultimos-10-anos/ . Metadata in `source_metadata.json` (CC BY 4.0, revisions possible). The original ZIP is not duplicated here; keep it unchanged for replication. E2a derives the legal footprint from RCM 15-B/2026, paragraph 2, January 30, and the municipal capacity inventory from DGEG/CAOP.
+
+## Reproduction
+From the combined package, first run E2a if necessary, then run:
+```
+python beyond_the_storm_E2b/analyze_consumption.py --inputs /path/to/inputs --capacity beyond_the_storm_E2/municipal_capacity_2025.csv --output beyond_the_storm_E2b
+```
+Dependencies: pandas, numpy, geopandas, matplotlib, openpyxl (E2a). Input archive names and SHA256 hashes are in audit.json. Raw records are not modified; signed values retained. District-only privacy aggregates (OUTROS) are excluded from municipal allocation, not redistributed. Absent voltage cells remain missing. Data denote consumption period, not billing date; voltage categories do not identify economic sectors. No hourly storm-window series is present in this monthly table.
+
+## Findings and checks
+- 310,745 rows; 69 months (Nov 2020-Jul 2026), 278 municipalities, 19,182 municipality-months. 38,225 observed municipality-month-voltage cells; 139 absent cells. 1,730 district-only records represent 1.1916% of total signed electricity in this snapshot. 395 negative records total -0.201662 GWh; do not assume negative corrections are errors.
+- February 2026 vs February 2025: medium/high/very high voltage, initial calamity municipalities -42.045 GWh (-10.8909%); other municipalities +10.897 GWh (+0.7352%). Difference -11.6261 percentage points. All 59 initially listed municipalities have matched records; comparison group has 217 observed of 219 municipalities for this voltage group. Across Jan-Jul comparisons, matching municipalities leaves estimates unchanged; positive-only sensitivity max 0.00168 percentage points.
+- Low voltage: +4.778% vs +10.033% in February. These are voltage classes, not residential/commercial/industrial sectors.
+- Historical February daily-average check (adjusts for leap years): initially listed municipalities, year-on-year change 2022 +3.40%, 2023 -9.49%, 2024 +8.54%, 2025 +6.25%, 2026 -10.89%; other municipalities +4.46%, +0.28%, +0.47%, +3.15%, +0.74%. The earlier negative February result is important: the 2026 contrast is not a unique pattern. No p-values or causal effect estimated.
+- The maps show absolute differences for 276 municipalities and percent differences for 166 with >=1 GWh baseline and present data. Color saturation +/-40% for percent map; complete raw values in CSV. Orange boundary is initial legal designation only, not a meteorological cluster or proof of a plant outage. The remaining area is not an unaffected control group.
+
+## Remaining data dependencies
+Need spatial weather data at hourly/daily resolution, updated demand through December 2026, independent outage/operational records, and explicit economic sector labels. Pedro's 29 November email confirms automatic archiving of postal-code hourly and substation 15-min data since November, but access to the actual archive and coverage of Charles remain unverified. Separate seasonal references, temporal changes, and potential confounders (sectoral demand, generation, capacity, weather, holidays, outage and operational records). No causal claim; no confirmed sustained recovery from these monthly comparisons. July's renewed negative difference warrants scrutiny. Two storm events are case studies, not independent samples for broad causal generalization.

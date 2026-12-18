@@ -1,0 +1,13 @@
+grid,event,cut_ms,max_ms,proxy_h,removed_proxy_h,nameplate_equivalent_gwh,pct_proxy
+8 representatives,Kristin,20,26.41,64.729,0.412,2.24334,0.6364998686832795
+8 representatives,Kristin,25,26.41,64.729,0.118,0.64251,0.18229850607919168
+8 representatives,Kristin,30,26.41,64.729,0.0,0.0,0.0
+8 representatives,Bruna-Charles,20,18.66,35.535000000000004,0.0,0.0,0.0
+8 representatives,Bruna-Charles,25,18.66,35.535000000000004,0.0,0.0,0.0
+8 representatives,Bruna-Charles,30,18.66,35.535000000000004,0.0,0.0,0.0
+75 positive-weight cells,Kristin,20,30.32,65.0138065,0.4768763,2.5965914535,0.7335000451019584
+75 positive-weight cells,Kristin,25,30.32,65.0138065,0.0860484,0.46853353799999997,0.1323540408297736
+75 positive-weight cells,Kristin,30,30.32,65.0138065,0.0142269,0.07746547050000001,0.021882890367294523
+75 positive-weight cells,Bruna-Charles,20,20.44,38.0087068,0.0256714,0.1474565216,0.06754084040554624
+75 positive-weight cells,Bruna-Charles,25,20.44,38.0087068,0.0,0.0,0.0
+75 positive-weight cells,Bruna-Charles,30,20.44,38.0087068,0.0,0.0,0.0

@@ -1,0 +1,19 @@
+event,timestamp,customers,scope,qualifier,source
+Kristin,2026-01-28 06:00,1000000,continental reported peak,approximate,https://www.e-redes.pt/pt-pt/noticias/2026/01/28/tempestade-kristin-e-redes-mobiliza-cerca-de-1200-operacionais-para
+Kristin,2026-01-29 08:00,450000,continental outstanding,approximate,https://www.e-redes.pt/pt-pt/noticias/2026/01/29/tempestade-kristin-e-redes-reforca-equipas-na-zona-centro-do-pais-para-repor
+Kristin,2026-01-30 15:00,266000,reported outstanding,approximate,https://www.e-redes.pt/pt-pt/noticias/2026/01/30/e-redes-reforca-operacionais-equipamentos-e-infra-estruturas-na-zona-centro
+Kristin,2026-02-01 19:00,159000,reported outstanding,approximate,https://www.e-redes.pt/pt-pt/noticias/2026/02/01/e-redes-reforca-acao-no-terreno-apos-depressao-kristin
+Kristin,2026-02-02 10:00,161000,reported outstanding,approximate,https://www.e-redes.pt/pt-pt/noticias/2026/02/02/e-redes-concentra-meios-operacionais-nos-distritos-mais-afetados
+Kristin,2026-02-04 08:00,93000,continental outstanding,approximate,https://www.e-redes.pt/pt-pt/noticias/2026/02/04/mais-de-6000-km-de-rede-danificada-e-redes-mantem-operacao-continua-perante
+Kristin,2026-02-04 08:00,87000,critical zones attributed to Kristin,approximate,https://www.e-redes.pt/pt-pt/noticias/2026/02/04/mais-de-6000-km-de-rede-danificada-e-redes-mantem-operacao-continua-perante
+Kristin,2026-02-05 15:30,89000,continental outstanding including Leonardo,approximate,https://www.e-redes.pt/pt-pt/noticias/2026/02/05/e-redes-reforca-operacao-com-2400-operacionais-mobilizados
+Kristin,2026-02-05 15:30,75000,critical zones attributed to Kristin,approximate,https://www.e-redes.pt/pt-pt/noticias/2026/02/05/e-redes-reforca-operacao-com-2400-operacionais-mobilizados
+Kristin,2026-02-10 08:00,41000,continental outstanding,approximate,https://www.e-redes.pt/pt-pt/noticias/2026/02/10/desce-para-35-mil-o-numero-de-clientes-sem-energia-na-zona-mais-afetada-pela
+Kristin,2026-02-10 08:00,35000,critical zones attributed to Kristin,approximate,https://www.e-redes.pt/pt-pt/noticias/2026/02/10/desce-para-35-mil-o-numero-de-clientes-sem-energia-na-zona-mais-afetada-pela
+Kristin,2026-02-11 08:00,39000,continental outstanding,approximate,https://www.e-redes.pt/pt-pt/noticias/2026/02/11/duas-semanas-apos-depressao-kristin-970-mil-clientes-com-energia-reposta
+Kristin,2026-02-11,30000,critical zones attributed to Kristin,approximate time unspecified,https://www.e-redes.pt/pt-pt/noticias/2026/02/11/duas-semanas-apos-depressao-kristin-970-mil-clientes-com-energia-reposta
+Kristin,2026-02-19 07:00,6500,critical zones attributed to Kristin,approximate,https://www.e-redes.pt/pt-pt/noticias/2026/02/19/e-redes-mantem-operacao-no-terreno-tres-semanas-apos-depressao-kristin
+Kristin,2026-02-26,,supply almost fully restored,qualitative only,https://www.e-redes.pt/pt-pt/noticias/2026/02/26/recuperacao-do-fornecimento-de-energia-esta-praticamente-concluida
+Charles,2026-11-11 07:00,2000,continental outstanding,approximate not peak,https://www.dn.pt/empresas/depresso-charles-deixa-dois-mil-clientes-sem-luz-em-casa-esta-madrugada
+Charles,2026-11-11 12:30,2000,continental outstanding,approximate not peak,https://rr.pt/noticia/pais/2026/11/11/apenas-algumas-centenas-de-clientes-sem-energia-pelas-19h30-diz-e-redes/493178/
+Charles,2026-11-11 19:30,,a few hundred customers still affected,qualitative only,https://rr.pt/noticia/pais/2026/11/11/apenas-algumas-centenas-de-clientes-sem-energia-pelas-19h30-diz-e-redes/493178/

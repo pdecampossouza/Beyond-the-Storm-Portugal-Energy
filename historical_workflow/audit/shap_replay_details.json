@@ -1,0 +1,49 @@
+{
+  "training_days": 361,
+  "evaluation_days": 89,
+  "reconstructed_days_per_fit": 91,
+  "max_additivity_error_gwh": 2.842170943040401e-14,
+  "fits": [
+    {
+      "tech": "wind",
+      "model": "Resource shape",
+      "predictions_checked": 91,
+      "max_prediction_difference_hours": 3.552713678800501e-15
+    },
+    {
+      "tech": "wind",
+      "model": "Random forest",
+      "predictions_checked": 91,
+      "max_prediction_difference_hours": 3.552713678800501e-15
+    },
+    {
+      "tech": "solar",
+      "model": "Ridge",
+      "predictions_checked": 91,
+      "max_prediction_difference_hours": 8.881784197001252e-16
+    },
+    {
+      "tech": "solar",
+      "model": "Random forest",
+      "predictions_checked": 91,
+      "max_prediction_difference_hours": 8.881784197001252e-16
+    }
+  ],
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "sklearn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "source_hashes": {
+    "energy_daily.csv": "367c1331b3e0dfe8fcccbee55a306fd90c225aec0129b205c742ca23d53a7a0e",
+    "weather_daily.csv": "c89ec40b0d2401dd851894d634eed2221cf06b732ed0e118fda467d6215986c9",
+    "E7_original_analyze.py": "1fd843e31b1001ab7967322640bf4517d2b99225da6a6b439bda2fe42917bec6",
+    "ren_capacity.csv": "447d744628a5bba5f3cf71423f7906db7e735ee6f1a4f64d2619ef37a898d71c",
+    "selected_models.csv": "eff81eda76e3632e3b44042c9b217d193b12e078fe7ff0b83570ce6f46632c2d",
+    "holdout_predictions.csv": "d262e9129b1506bdca79f159c897da944bec8e82347762cd8c0fb050029ce611",
+    "E7_original_requirements.txt": "eda7fc8ee3fdecc9af633f5511daeb9b356e97c5eccc94dc448c502b61b55083",
+    "integrated_daily.csv": "97d737f94fc05566f9cd8ca5b984b8b4a23626535d5556f2616f8034f398ea99",
+    "ren_capacity_more.csv": "b3d08b672dab3ff1d32714d4a7e167a9ed77208f4d5f37c342dbb2a590f5d007"
+  }
+}

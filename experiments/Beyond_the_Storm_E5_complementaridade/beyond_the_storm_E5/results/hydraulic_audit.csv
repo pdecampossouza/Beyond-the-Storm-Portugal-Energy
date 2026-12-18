@@ -1,0 +1,6 @@
+week,inflow_excl_mini_sum_rounded,discharge_sum_rounded,storage_end,discharges_reported_gwh,storage_gwh,inflow_total_gwh,inflow_mini_gwh,discharge_rounding_diff
+4,942,39,2657,39,2657,997,53,0
+5,733,198,2703,199,2703,781,49,-1
+44,82,4,1412,4,1412,85,2,0
+45,169,7,1412,4,1412,172,5,3
+46,398,7,1663,5,1663,431,32,2

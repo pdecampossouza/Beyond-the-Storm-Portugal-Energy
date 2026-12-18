@@ -1,0 +1,277 @@
+data,initial_calamity,nivel_de_tensao,municipalities_with_records
+2020-11,False,Baixa Tensão,219
+2020-11,False,"Muito Alta, Alta e Média Tensões",217
+2020-11,True,Baixa Tensão,59
+2020-11,True,"Muito Alta, Alta e Média Tensões",59
+2020-12,False,Baixa Tensão,219
+2020-12,False,"Muito Alta, Alta e Média Tensões",217
+2020-12,True,Baixa Tensão,59
+2020-12,True,"Muito Alta, Alta e Média Tensões",59
+2021-01,False,Baixa Tensão,219
+2021-01,False,"Muito Alta, Alta e Média Tensões",217
+2021-01,True,Baixa Tensão,59
+2021-01,True,"Muito Alta, Alta e Média Tensões",59
+2021-02,False,Baixa Tensão,219
+2021-02,False,"Muito Alta, Alta e Média Tensões",217
+2021-02,True,Baixa Tensão,59
+2021-02,True,"Muito Alta, Alta e Média Tensões",59
+2021-03,False,Baixa Tensão,219
+2021-03,False,"Muito Alta, Alta e Média Tensões",216
+2021-03,True,Baixa Tensão,59
+2021-03,True,"Muito Alta, Alta e Média Tensões",59
+2021-04,False,Baixa Tensão,219
+2021-04,False,"Muito Alta, Alta e Média Tensões",217
+2021-04,True,Baixa Tensão,59
+2021-04,True,"Muito Alta, Alta e Média Tensões",59
+2021-05,False,Baixa Tensão,219
+2021-05,False,"Muito Alta, Alta e Média Tensões",217
+2021-05,True,Baixa Tensão,59
+2021-05,True,"Muito Alta, Alta e Média Tensões",59
+2021-06,False,Baixa Tensão,219
+2021-06,False,"Muito Alta, Alta e Média Tensões",217
+2021-06,True,Baixa Tensão,59
+2021-06,True,"Muito Alta, Alta e Média Tensões",59
+2021-07,False,Baixa Tensão,219
+2021-07,False,"Muito Alta, Alta e Média Tensões",217
+2021-07,True,Baixa Tensão,59
+2021-07,True,"Muito Alta, Alta e Média Tensões",59
+2021-08,False,Baixa Tensão,219
+2021-08,False,"Muito Alta, Alta e Média Tensões",217
+2021-08,True,Baixa Tensão,59
+2021-08,True,"Muito Alta, Alta e Média Tensões",59
+2021-09,False,Baixa Tensão,219
+2021-09,False,"Muito Alta, Alta e Média Tensões",217
+2021-09,True,Baixa Tensão,59
+2021-09,True,"Muito Alta, Alta e Média Tensões",59
+2021-10,False,Baixa Tensão,219
+2021-10,False,"Muito Alta, Alta e Média Tensões",217
+2021-10,True,Baixa Tensão,59
+2021-10,True,"Muito Alta, Alta e Média Tensões",59
+2021-11,False,Baixa Tensão,219
+2021-11,False,"Muito Alta, Alta e Média Tensões",217
+2021-11,True,Baixa Tensão,59
+2021-11,True,"Muito Alta, Alta e Média Tensões",59
+2021-12,False,Baixa Tensão,219
+2021-12,False,"Muito Alta, Alta e Média Tensões",217
+2021-12,True,Baixa Tensão,59
+2021-12,True,"Muito Alta, Alta e Média Tensões",59
+2022-01,False,Baixa Tensão,219
+2022-01,False,"Muito Alta, Alta e Média Tensões",217
+2022-01,True,Baixa Tensão,59
+2022-01,True,"Muito Alta, Alta e Média Tensões",59
+2022-02,False,Baixa Tensão,219
+2022-02,False,"Muito Alta, Alta e Média Tensões",217
+2022-02,True,Baixa Tensão,59
+2022-02,True,"Muito Alta, Alta e Média Tensões",59
+2022-03,False,Baixa Tensão,219
+2022-03,False,"Muito Alta, Alta e Média Tensões",217
+2022-03,True,Baixa Tensão,59
+2022-03,True,"Muito Alta, Alta e Média Tensões",59
+2022-04,False,Baixa Tensão,219
+2022-04,False,"Muito Alta, Alta e Média Tensões",217
+2022-04,True,Baixa Tensão,59
+2022-04,True,"Muito Alta, Alta e Média Tensões",59
+2022-05,False,Baixa Tensão,219
+2022-05,False,"Muito Alta, Alta e Média Tensões",217
+2022-05,True,Baixa Tensão,59
+2022-05,True,"Muito Alta, Alta e Média Tensões",59
+2022-06,False,Baixa Tensão,219
+2022-06,False,"Muito Alta, Alta e Média Tensões",217
+2022-06,True,Baixa Tensão,59
+2022-06,True,"Muito Alta, Alta e Média Tensões",59
+2022-07,False,Baixa Tensão,219
+2022-07,False,"Muito Alta, Alta e Média Tensões",217
+2022-07,True,Baixa Tensão,59
+2022-07,True,"Muito Alta, Alta e Média Tensões",59
+2022-08,False,Baixa Tensão,219
+2022-08,False,"Muito Alta, Alta e Média Tensões",217
+2022-08,True,Baixa Tensão,59
+2022-08,True,"Muito Alta, Alta e Média Tensões",59
+2022-09,False,Baixa Tensão,219
+2022-09,False,"Muito Alta, Alta e Média Tensões",217
+2022-09,True,Baixa Tensão,59
+2022-09,True,"Muito Alta, Alta e Média Tensões",59
+2022-10,False,Baixa Tensão,219
+2022-10,False,"Muito Alta, Alta e Média Tensões",217
+2022-10,True,Baixa Tensão,59
+2022-10,True,"Muito Alta, Alta e Média Tensões",59
+2022-11,False,Baixa Tensão,219
+2022-11,False,"Muito Alta, Alta e Média Tensões",217
+2022-11,True,Baixa Tensão,59
+2022-11,True,"Muito Alta, Alta e Média Tensões",59
+2022-12,False,Baixa Tensão,219
+2022-12,False,"Muito Alta, Alta e Média Tensões",217
+2022-12,True,Baixa Tensão,59
+2022-12,True,"Muito Alta, Alta e Média Tensões",59
+2023-01,False,Baixa Tensão,219
+2023-01,False,"Muito Alta, Alta e Média Tensões",217
+2023-01,True,Baixa Tensão,59
+2023-01,True,"Muito Alta, Alta e Média Tensões",59
+2023-02,False,Baixa Tensão,219
+2023-02,False,"Muito Alta, Alta e Média Tensões",217
+2023-02,True,Baixa Tensão,59
+2023-02,True,"Muito Alta, Alta e Média Tensões",59
+2023-03,False,Baixa Tensão,219
+2023-03,False,"Muito Alta, Alta e Média Tensões",217
+2023-03,True,Baixa Tensão,59
+2023-03,True,"Muito Alta, Alta e Média Tensões",59
+2023-04,False,Baixa Tensão,219
+2023-04,False,"Muito Alta, Alta e Média Tensões",217
+2023-04,True,Baixa Tensão,59
+2023-04,True,"Muito Alta, Alta e Média Tensões",59
+2023-05,False,Baixa Tensão,219
+2023-05,False,"Muito Alta, Alta e Média Tensões",217
+2023-05,True,Baixa Tensão,59
+2023-05,True,"Muito Alta, Alta e Média Tensões",59
+2023-06,False,Baixa Tensão,219
+2023-06,False,"Muito Alta, Alta e Média Tensões",217
+2023-06,True,Baixa Tensão,59
+2023-06,True,"Muito Alta, Alta e Média Tensões",59
+2023-07,False,Baixa Tensão,219
+2023-07,False,"Muito Alta, Alta e Média Tensões",217
+2023-07,True,Baixa Tensão,59
+2023-07,True,"Muito Alta, Alta e Média Tensões",59
+2023-08,False,Baixa Tensão,219
+2023-08,False,"Muito Alta, Alta e Média Tensões",217
+2023-08,True,Baixa Tensão,59
+2023-08,True,"Muito Alta, Alta e Média Tensões",59
+2023-09,False,Baixa Tensão,219
+2023-09,False,"Muito Alta, Alta e Média Tensões",217
+2023-09,True,Baixa Tensão,59
+2023-09,True,"Muito Alta, Alta e Média Tensões",59
+2023-10,False,Baixa Tensão,219
+2023-10,False,"Muito Alta, Alta e Média Tensões",217
+2023-10,True,Baixa Tensão,59
+2023-10,True,"Muito Alta, Alta e Média Tensões",59
+2023-11,False,Baixa Tensão,219
+2023-11,False,"Muito Alta, Alta e Média Tensões",217
+2023-11,True,Baixa Tensão,59
+2023-11,True,"Muito Alta, Alta e Média Tensões",59
+2023-12,False,Baixa Tensão,219
+2023-12,False,"Muito Alta, Alta e Média Tensões",217
+2023-12,True,Baixa Tensão,59
+2023-12,True,"Muito Alta, Alta e Média Tensões",59
+2024-01,False,Baixa Tensão,219
+2024-01,False,"Muito Alta, Alta e Média Tensões",217
+2024-01,True,Baixa Tensão,59
+2024-01,True,"Muito Alta, Alta e Média Tensões",59
+2024-02,False,Baixa Tensão,219
+2024-02,False,"Muito Alta, Alta e Média Tensões",217
+2024-02,True,Baixa Tensão,59
+2024-02,True,"Muito Alta, Alta e Média Tensões",59
+2024-03,False,Baixa Tensão,219
+2024-03,False,"Muito Alta, Alta e Média Tensões",217
+2024-03,True,Baixa Tensão,59
+2024-03,True,"Muito Alta, Alta e Média Tensões",59
+2024-04,False,Baixa Tensão,219
+2024-04,False,"Muito Alta, Alta e Média Tensões",217
+2024-04,True,Baixa Tensão,59
+2024-04,True,"Muito Alta, Alta e Média Tensões",59
+2024-05,False,Baixa Tensão,219
+2024-05,False,"Muito Alta, Alta e Média Tensões",217
+2024-05,True,Baixa Tensão,59
+2024-05,True,"Muito Alta, Alta e Média Tensões",59
+2024-06,False,Baixa Tensão,219
+2024-06,False,"Muito Alta, Alta e Média Tensões",217
+2024-06,True,Baixa Tensão,59
+2024-06,True,"Muito Alta, Alta e Média Tensões",59
+2024-07,False,Baixa Tensão,219
+2024-07,False,"Muito Alta, Alta e Média Tensões",217
+2024-07,True,Baixa Tensão,59
+2024-07,True,"Muito Alta, Alta e Média Tensões",59
+2024-08,False,Baixa Tensão,219
+2024-08,False,"Muito Alta, Alta e Média Tensões",217
+2024-08,True,Baixa Tensão,59
+2024-08,True,"Muito Alta, Alta e Média Tensões",59
+2024-09,False,Baixa Tensão,219
+2024-09,False,"Muito Alta, Alta e Média Tensões",217
+2024-09,True,Baixa Tensão,59
+2024-09,True,"Muito Alta, Alta e Média Tensões",59
+2024-10,False,Baixa Tensão,219
+2024-10,False,"Muito Alta, Alta e Média Tensões",217
+2024-10,True,Baixa Tensão,59
+2024-10,True,"Muito Alta, Alta e Média Tensões",59
+2024-11,False,Baixa Tensão,219
+2024-11,False,"Muito Alta, Alta e Média Tensões",217
+2024-11,True,Baixa Tensão,59
+2024-11,True,"Muito Alta, Alta e Média Tensões",59
+2024-12,False,Baixa Tensão,219
+2024-12,False,"Muito Alta, Alta e Média Tensões",217
+2024-12,True,Baixa Tensão,59
+2024-12,True,"Muito Alta, Alta e Média Tensões",59
+2025-01,False,Baixa Tensão,219
+2025-01,False,"Muito Alta, Alta e Média Tensões",217
+2025-01,True,Baixa Tensão,59
+2025-01,True,"Muito Alta, Alta e Média Tensões",59
+2025-02,False,Baixa Tensão,219
+2025-02,False,"Muito Alta, Alta e Média Tensões",217
+2025-02,True,Baixa Tensão,59
+2025-02,True,"Muito Alta, Alta e Média Tensões",59
+2025-03,False,Baixa Tensão,219
+2025-03,False,"Muito Alta, Alta e Média Tensões",217
+2025-03,True,Baixa Tensão,59
+2025-03,True,"Muito Alta, Alta e Média Tensões",59
+2025-04,False,Baixa Tensão,219
+2025-04,False,"Muito Alta, Alta e Média Tensões",217
+2025-04,True,Baixa Tensão,59
+2025-04,True,"Muito Alta, Alta e Média Tensões",59
+2025-05,False,Baixa Tensão,219
+2025-05,False,"Muito Alta, Alta e Média Tensões",217
+2025-05,True,Baixa Tensão,59
+2025-05,True,"Muito Alta, Alta e Média Tensões",59
+2025-06,False,Baixa Tensão,219
+2025-06,False,"Muito Alta, Alta e Média Tensões",217
+2025-06,True,Baixa Tensão,59
+2025-06,True,"Muito Alta, Alta e Média Tensões",59
+2025-07,False,Baixa Tensão,219
+2025-07,False,"Muito Alta, Alta e Média Tensões",217
+2025-07,True,Baixa Tensão,59
+2025-07,True,"Muito Alta, Alta e Média Tensões",59
+2025-08,False,Baixa Tensão,219
+2025-08,False,"Muito Alta, Alta e Média Tensões",217
+2025-08,True,Baixa Tensão,59
+2025-08,True,"Muito Alta, Alta e Média Tensões",59
+2025-09,False,Baixa Tensão,219
+2025-09,False,"Muito Alta, Alta e Média Tensões",217
+2025-09,True,Baixa Tensão,59
+2025-09,True,"Muito Alta, Alta e Média Tensões",59
+2025-10,False,Baixa Tensão,219
+2025-10,False,"Muito Alta, Alta e Média Tensões",217
+2025-10,True,Baixa Tensão,59
+2025-10,True,"Muito Alta, Alta e Média Tensões",59
+2025-11,False,Baixa Tensão,219
+2025-11,False,"Muito Alta, Alta e Média Tensões",217
+2025-11,True,Baixa Tensão,59
+2025-11,True,"Muito Alta, Alta e Média Tensões",59
+2025-12,False,Baixa Tensão,219
+2025-12,False,"Muito Alta, Alta e Média Tensões",217
+2025-12,True,Baixa Tensão,59
+2025-12,True,"Muito Alta, Alta e Média Tensões",59
+2026-01,False,Baixa Tensão,219
+2026-01,False,"Muito Alta, Alta e Média Tensões",217
+2026-01,True,Baixa Tensão,59
+2026-01,True,"Muito Alta, Alta e Média Tensões",59
+2026-02,False,Baixa Tensão,219
+2026-02,False,"Muito Alta, Alta e Média Tensões",217
+2026-02,True,Baixa Tensão,59
+2026-02,True,"Muito Alta, Alta e Média Tensões",59
+2026-03,False,Baixa Tensão,219
+2026-03,False,"Muito Alta, Alta e Média Tensões",217
+2026-03,True,Baixa Tensão,59
+2026-03,True,"Muito Alta, Alta e Média Tensões",59
+2026-04,False,Baixa Tensão,219
+2026-04,False,"Muito Alta, Alta e Média Tensões",217
+2026-04,True,Baixa Tensão,59
+2026-04,True,"Muito Alta, Alta e Média Tensões",59
+2026-05,False,Baixa Tensão,219
+2026-05,False,"Muito Alta, Alta e Média Tensões",217
+2026-05,True,Baixa Tensão,59
+2026-05,True,"Muito Alta, Alta e Média Tensões",59
+2026-06,False,Baixa Tensão,219
+2026-06,False,"Muito Alta, Alta e Média Tensões",217
+2026-06,True,Baixa Tensão,59
+2026-06,True,"Muito Alta, Alta e Média Tensões",59
+2026-07,False,Baixa Tensão,219
+2026-07,False,"Muito Alta, Alta e Média Tensões",217
+2026-07,True,Baixa Tensão,59
+2026-07,True,"Muito Alta, Alta e Média Tensões",59

@@ -1,0 +1,33 @@
+{
+  "national_days": 80,
+  "new_days": 68,
+  "max_balance_residual_gwh": 1,
+  "max_trade_residual_gwh": 2,
+  "panel_original_rows": 38225,
+  "panel_balanced_rows": 38157,
+  "balanced_groups": [
+    {
+      "voltage": "LV",
+      "initial_calamity": false,
+      "municipalities": 219
+    },
+    {
+      "voltage": "LV",
+      "initial_calamity": true,
+      "municipalities": 59
+    },
+    {
+      "voltage": "MV/HV/EHV",
+      "initial_calamity": false,
+      "municipalities": 216
+    },
+    {
+      "voltage": "MV/HV/EHV",
+      "initial_calamity": true,
+      "municipalities": 59
+    }
+  ],
+  "source_temperature_corrected_available_days": 68,
+  "outage_interpolation": false,
+  "historical_reference_is_causal": false
+}

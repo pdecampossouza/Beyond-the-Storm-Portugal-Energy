@@ -1,0 +1,29 @@
+{
+  "observed_rows": 984,
+  "unique_nodes": 123,
+  "municipalities": 278,
+  "node_days_queried": 5904,
+  "max_grid_distance_km": 22.59080093701307,
+  "mean_grid_distance_km": 10.036337896616995,
+  "selected_k": {
+    "Jan": 2,
+    "Nov": 4
+  },
+  "pooled_k": 3,
+  "source_hashes": {
+    "grid.csv": "b8ed26b22ba891dc88b49bbb5b800e7c2a1e37479dd5e63b7b6b84bb5688648b",
+    "municipal_grid.csv": "35c20d29b49e92c85ed9e44f87af29c065ea8fc1403047544e2bbb462903d094",
+    "era5_window_aggregates.csv": "6d59601013d9de1b039b015266e0e8e78915dc9a0a6e4a0610c00296c68d2cc4",
+    "municipal_capacity_2025.csv": "ac76b0f21979aca415488a2efb454d334bf42b55fc0a27803cda2208dfed1471",
+    "homologous_municipal_comparison.csv": "8f97dbecf2a208ac335d599c97e7fbab6b27360d06fbd76864ec57b29ca984a5"
+  },
+  "important_limits": [
+    "ERA5 reanalysis, not direct municipal observations; station comparison is approximate, not co-located",
+    "3 matched historical years only, not a climatological normal",
+    "6-day windows: combined storm sequences; no event causal attribution",
+    "2025 installed capacity, not actual 2026 plant availability or damage",
+    "Repeated grid assignments and spatial dependence; no independent-municipality p-values",
+    "E-REDES consumption through July 2026, cannot analyse Nov consumption yet",
+    "No hourly wind at hub height or measured outages"
+  ]
+}

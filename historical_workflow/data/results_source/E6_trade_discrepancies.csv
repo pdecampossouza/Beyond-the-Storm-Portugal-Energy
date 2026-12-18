@@ -1,0 +1,2 @@
+date,total_generation,hydro,wind,solar,gas,storage_discharge,storage_charge,net_import,consumption,imports,exports,temperature_corrected_consumption,balance_residual_gwh,trade_residual_gwh
+2026-02-15,163,42,68,6,29,10,11,-3,148,9,10,152.0,1,-2

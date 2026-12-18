@@ -1,0 +1,21 @@
+{
+  "sources": [
+    "/mnt/data/Beyond_the_Storm_peer_review.zip",
+    "/mnt/data/Beyond_the_Storm_E7_benchmarking.zip",
+    "/mnt/data/Beyond_the_Storm_E8_robustez.zip"
+  ],
+  "entries": {
+    "/mnt/data/Beyond_the_Storm_peer_review.zip": [
+      "sha256",
+      "67516296c2e5d735f17c80a22fa458f1f862a602c184d3e3c875aabddc8fa410"
+    ],
+    "/mnt/data/Beyond_the_Storm_E7_benchmarking.zip": [
+      "sha256",
+      "ff16ff472562736e5871ac20286467de284d93bcda37111ed8d4bb09989bc9ac"
+    ],
+    "/mnt/data/Beyond_the_Storm_E8_robustez.zip": [
+      "sha256",
+      "5ff41204393dcfe3cf0c344482d89d9d3199b1dab7a5815bda13eb28e7668ff3"
+    ]
+  }
+}

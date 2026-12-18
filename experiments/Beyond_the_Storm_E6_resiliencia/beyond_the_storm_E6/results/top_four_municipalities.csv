@@ -1,0 +1,5 @@
+data,dtmn,municipio,initial_calamity,nivel_de_tensao,energia_ativa_kwh,positive_kwh,month,daily_gwh,distrito_ilha,nuts3,voltage,prev_daily_gwh,growth_pct,year,calendar_month,absolute_change_daily_gwh
+2026-02,0605,Figueira da Foz,True,"Muito Alta, Alta e Média Tensões",75548965.19,75548965.19,2026-02,2.698177328214286,Coimbra,Região de Coimbra,MV/HV/EHV,3.2163654894642852,-16.11098499058664,2026,2,-0.5181881612499994
+2026-02,1009,Leiria,True,"Muito Alta, Alta e Média Tensões",21196917.275,21196917.275,2026-02,0.7570327598214285,Leiria,Região de Leiria,MV/HV/EHV,1.050244526642857,-27.91842845957885,2026,2,-0.2932117668214286
+2026-02,0603,Coimbra,True,"Muito Alta, Alta e Média Tensões",23725544.929,23725544.929,2026-02,0.8473408903214287,Coimbra,Região de Coimbra,MV/HV/EHV,1.0332496750357143,-17.992629391135274,2026,2,-0.18590878471428562
+2026-02,1010,Marinha Grande,True,"Muito Alta, Alta e Média Tensões",34616700.518,34616700.518,2026-02,1.2363107327857144,Leiria,Região de Leiria,MV/HV/EHV,1.3653718362857143,-9.452450978562077,2026,2,-0.1290611035

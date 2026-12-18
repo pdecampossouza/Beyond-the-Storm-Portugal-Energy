@@ -1,0 +1,19 @@
+source,scope,url,status
+REN DataHub,January 2023 and 2024,https://datahub.ren.pt/pt/eletricidade/balanco-mensal/?date=2024-01-31,transcribed
+REN DataHub,February 2023 and 2024,https://datahub.ren.pt/pt/eletricidade/balanco-mensal/?date=2024-02-29,transcribed
+REN DataHub,March 2023 and 2024,https://datahub.ren.pt/pt/eletricidade/balanco-mensal/?date=2024-03-31,transcribed
+REN DataHub,January 2025 and 2026,https://datahub.ren.pt/pt/eletricidade/balanco-mensal?date=2026-01-31,transcribed
+REN DataHub,February 2025 and 2026,https://datahub.ren.pt/pt/eletricidade/balanco-mensal/?date=2026-02-28,transcribed
+REN DataHub,March 2025 and 2026,https://datahub.ren.pt/pt/eletricidade/balanco-mensal/?date=2026-03-31,transcribed
+REN DataHub,April 2025 and 2026,https://datahub.ren.pt/pt/eletricidade/balanco-mensal/?date=2026-04-30,transcribed
+REN DataHub,November 2025 and 2026,https://datahub.ren.pt/eletricidade/balanco-mensal/,transcribed from current November 2026 full table
+REN DataHub,December 2024 and 2025,https://datahub.ren.pt/pt/eletricidade/balanco-mensal/?date=2025-12-31,transcribed
+REN,API documentation,https://datahub.ren.pt/pt/instrucoes-api/,documented but API inaccessible
+REN,Q1 2026 operational context,https://www.ren.pt/pt-pt/media/noticias/primeiro-trimestre-de-2026-com-consumo-recorde-de-energia-eletrica,read
+REN,Charles preventive action,https://www.ren.pt/repository/noticias/noticias/ren-ativou-plano-de-atuacao-em-situacoes-em-emergencia-e-crise,read
+IPMA,January 2026 final climatological report,https://www.ipma.pt/pt/media/noticias/news.detail.jsp?f=boletim_climatologico_janeiro_2026.html&y=2026,read
+IPMA,Charles forecast and evolution,https://www.ipma.pt/pt/media/noticias/news.detail.jsp?f=Depressao_charles.html&y=2026,read
+IPMA,November 2026 climatological report,https://www.ipma.pt/pt/media/noticias/news.detail.jsp?f=Boletim_clima_novembro_2026.png&y=2026,read
+DGEG,Installed capacity by municipality 2000-2025,https://dgeg.gov.pt/media/tjxpplup/dgeg-epc-2000-2025.xlsx,download failed
+DGT,CAOP 2025 mainland geopackage,https://geo2.dgterritorio.gov.pt/caop/CAOP_Continente_2025-gpkg.zip,not downloaded
+E-REDES,Monthly billed consumption by municipality and voltage,https://e-redes.opendatasoft.com/explore/dataset/3-consumos-faturados-por-municipio-ultimos-10-anos/information/,metadata checked only

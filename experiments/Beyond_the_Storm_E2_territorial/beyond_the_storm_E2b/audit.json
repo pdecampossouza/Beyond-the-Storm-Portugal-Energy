@@ -1,0 +1,25 @@
+{
+  "rows": 310745,
+  "month_min": "2020-11",
+  "month_max": "2026-07",
+  "months": 69,
+  "mapped_codes": 278,
+  "mapped_municipality_months": 19182,
+  "observed_voltage_cells": 38225,
+  "missing_voltage_cells": 139,
+  "excluded_district_rows": 1730,
+  "excluded_district_GWh": 3180.6202324970004,
+  "excluded_share_pct": 1.1916277864669558,
+  "negative_rows": 395,
+  "negative_GWh": -0.20166204699999998,
+  "max_matched_sensitivity_pp": 0.0,
+  "max_positive_only_sensitivity_pp": 0.0016760227306455988,
+  "feb_high_pct_map_valid": 166,
+  "feb_high_abs_map_valid": 276,
+  "sources": {
+    "E_REDES_Coleta_e_Diagnostico_v1 1.zip": "74ac96499fd566384233a0a0f8345a13e3acc636149f5220b500f0c8dd854101",
+    "CAOP_Continente_2025-gpkg.zip": "87cd67f4b1fbadf23d9324e6fb231ff05531e4db347af36ccc7c6cbabe3ecd1d",
+    "municipal_capacity_2025.csv": "ac76b0f21979aca415488a2efb454d334bf42b55fc0a27803cda2208dfed1471"
+  },
+  "dataset_member": "E_REDES_Data_Kit/coleta_real/coleta_20261114T130141Z_7be2ea/3-consumos-faturados-por-municipio-ultimos-10-anos/dados.csv"
+}

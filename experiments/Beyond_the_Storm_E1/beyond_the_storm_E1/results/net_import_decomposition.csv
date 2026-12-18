@@ -1,0 +1,6 @@
+month,delta_demand,minus_delta_generation,delta_storage_charge,delta_reporting_residual,observed_delta_net_import,reconstructed_delta_net_import
+1,384,-613,5,0,-224,-224
+2,167,-813,13,0,-633,-633
+3,-43,326,-3,0,280,280
+4,85,829,75,-1,988,988
+11,77,77,54,0,208,208

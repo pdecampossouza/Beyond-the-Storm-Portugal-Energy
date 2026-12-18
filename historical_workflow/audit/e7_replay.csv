@@ -1,0 +1,7 @@
+file,rows,maximum_numeric_abs_difference,pass_tolerance_1e_8
+validation_predictions.csv,4338,0.0,True
+holdout_predictions.csv,1638,0.0,True
+validation_scores.csv,18,0.0,True
+holdout_scores.csv,18,0.0,True
+event_scores_all_models.csv,36,0.0,True
+feature_group_ablation.csv,12,0.0,True

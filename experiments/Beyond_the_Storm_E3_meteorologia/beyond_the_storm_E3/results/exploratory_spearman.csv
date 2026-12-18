@@ -1,0 +1,7 @@
+voltage,feature,nodes,spearman_rho_descriptive
+Baixa Tensão,gust_kmh,123,-0.06775916867299608
+Baixa Tensão,rain_anom_mm,123,0.3823185144042088
+Baixa Tensão,solar_deficit_pct,123,0.19891398279397918
+"Muito Alta, Alta e Média Tensões",gust_kmh,123,-0.2293317787194373
+"Muito Alta, Alta e Média Tensões",rain_anom_mm,123,-0.07747298635411395
+"Muito Alta, Alta e Média Tensões",solar_deficit_pct,123,0.06151732855244999

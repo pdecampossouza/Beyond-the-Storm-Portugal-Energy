@@ -1,0 +1,22 @@
+{
+  "municipalities": 278,
+  "initial_calamity_municipalities": 59,
+  "missing_municipality_joins": 0,
+  "unallocated_pv_MW": 1.3038599999999998,
+  "input_sha256": {
+    "dgeg-epc-2000-2025.xlsx": "07007d66af572861d42a779b692172ed9c6bf0392090d2c28f2c84102d98a2ca",
+    "CAOP_Continente_2025-gpkg.zip": "87cd67f4b1fbadf23d9324e6fb231ff05531e4db347af36ccc7c6cbabe3ecd1d"
+  },
+  "legal_source": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/15-b-2026-1031784677",
+  "capacity_source": "https://dgeg.gov.pt/media/tjxpplup/dgeg-epc-2000-2025.xlsx",
+  "boundary_source": "https://geo2.dgterritorio.gov.pt/caop/CAOP_Continente_2025-gpkg.zip",
+  "assumptions": [
+    "DGEG absent technology rows interpreted as no recorded capacity; all present values numeric",
+    "Lagoa (Algarve) matched to Lagoa in CAOP, mainland only",
+    "Excluded islands, subcategory rows, emergency units and batteries",
+    "PV unallocated row retained separately",
+    "initial legal designation only, not subsequent extensions or actual plant outages",
+    "Municipal whole-area overlay, not geolocated power plants",
+    "No meteorological clustering yet"
+  ]
+}

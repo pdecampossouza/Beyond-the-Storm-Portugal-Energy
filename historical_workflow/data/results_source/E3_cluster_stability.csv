@@ -1,0 +1,15 @@
+event,test,ARI_median,ARI_p10
+Jan,"node bootstrap (100 fits), descriptive not CI",0.8706607743431,0.7187530004125499
+Jan,"robust scaler, same k",0.8706607743431,
+Jan,"Ward, same k",0.4276332659232756,
+Jan,"gust anomaly instead of absolute gust, same k",0.8394236070806732,
+Jan,"leave historical year 2023 out, same k",0.7809371894929577,
+Jan,"leave historical year 2024 out, same k",0.7514768613060898,
+Jan,"leave historical year 2025 out, same k",0.8412130703462287,
+Nov,"node bootstrap (100 fits), descriptive not CI",0.7832667456188264,0.49638692444626015
+Nov,"robust scaler, same k",0.973746418146988,
+Nov,"Ward, same k",0.7429088251270444,
+Nov,"gust anomaly instead of absolute gust, same k",0.4074581499749375,
+Nov,"leave historical year 2023 out, same k",0.3069619505537715,
+Nov,"leave historical year 2024 out, same k",0.5005323366336104,
+Nov,"leave historical year 2025 out, same k",0.48715595367961734,

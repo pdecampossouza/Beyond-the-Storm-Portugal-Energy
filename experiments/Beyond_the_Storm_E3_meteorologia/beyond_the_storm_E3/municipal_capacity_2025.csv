@@ -1,0 +1,279 @@
+dtmn,municipio,distrito_ilha,nuts3_cod,nuts3,nuts2,nuts1,area_ha,perimetro_km,n_freguesias,Hydropower,Wind,Solar PV,Thermal,Wave,initial_calamity
+0101,Águeda,Aveiro,191,Região de Aveiro,Centro,Continente,33527.44,105,15,0.0,0.0,35.4388,0.0,0.0,False
+0102,Albergaria-a-Velha,Aveiro,191,Região de Aveiro,Centro,Continente,15882.5,82,6,2.821,0.0,34.336330000000004,0.0,0.0,False
+0103,Anadia,Aveiro,191,Região de Aveiro,Centro,Continente,21663.48,75,10,0.0,0.0,12.38755,0.0,0.0,False
+0104,Arouca,Aveiro,11A,Área Metropolitana do Porto,Norte,Continente,32910.52,118,16,3.52,41.3,6.112,0.0,0.0,False
+0105,Aveiro,Aveiro,191,Região de Aveiro,Centro,Continente,19757.57,77,10,0.073,0.006,32.59951,59.649,0.0,False
+0106,Castelo de Paiva,Aveiro,11C,Tâmega e Sousa,Norte,Continente,11500.53,61,9,0.0,0.0,3.25442,0.0,0.0,False
+0107,Espinho,Aveiro,11A,Área Metropolitana do Porto,Norte,Continente,2105.68,24,5,0.0,0.0,4.0796399999999995,1.54,0.0,False
+0108,Estarreja,Aveiro,191,Região de Aveiro,Centro,Continente,10817.33,68,6,0.0,0.0025,14.132099999999998,13.96,0.0,False
+0109,Santa Maria da Feira,Aveiro,11A,Área Metropolitana do Porto,Norte,Continente,21587.65,88,28,0.0,0.00368,47.81766,5.052,0.0,False
+0110,Ílhavo,Aveiro,191,Região de Aveiro,Centro,Continente,7347.55,41,4,0.0,0.0,17.31614,2.668,0.0,False
+0111,Mealhada,Aveiro,192,Região de Coimbra,Centro,Continente,11065.66,65,8,0.0,0.0,10.72134,0.0,0.0,True
+0112,Murtosa,Aveiro,191,Região de Aveiro,Centro,Continente,7308.78,47,4,0.0,0.00736,1.79515,0.0,0.0,False
+0113,Oliveira de Azeméis,Aveiro,11A,Área Metropolitana do Porto,Norte,Continente,16110.41,86,13,1.4774500000000002,0.0,36.46664,14.75,0.0,False
+0114,Oliveira do Bairro,Aveiro,191,Região de Aveiro,Centro,Continente,8731.99,52,4,0.0,0.0,15.065306,5.4,0.0,False
+0115,Ovar,Aveiro,191,Região de Aveiro,Centro,Continente,14770.25,71,8,0.005,0.0,32.20973,2.93,0.0,False
+0116,São João da Madeira,Aveiro,11A,Área Metropolitana do Porto,Norte,Continente,794.3,13,1,0.0,0.0,9.07971,0.0,0.0,False
+0117,Sever do Vouga,Aveiro,191,Região de Aveiro,Centro,Continente,12987.56,68,9,13.836,0.8,4.34893,0.0,0.0,False
+0118,Vagos,Aveiro,191,Região de Aveiro,Centro,Continente,16491.5,60,11,0.0,3.6,10.269320000000002,0.0,0.0,True
+0119,Vale de Cambra,Aveiro,11A,Área Metropolitana do Porto,Norte,Continente,14733.47,69,7,0.205,0.00368,8.438660000000002,0.0,0.0,False
+0201,Aljustrel,Beja,1C2,Baixo Alentejo,Alentejo,Continente,45847.41,112,5,1.646,0.0,15.93916,0.0,0.0,False
+0202,Almodôvar,Beja,1C2,Baixo Alentejo,Alentejo,Continente,77788.03,199,8,0.0,30.35,11.288772000000002,0.0,0.0,False
+0203,Alvito,Beja,1C2,Baixo Alentejo,Alentejo,Continente,26485.32,81,2,2.492,0.0,1.1446500000000002,0.0,0.0,False
+0204,Barrancos,Beja,1C2,Baixo Alentejo,Alentejo,Continente,16841.73,106,1,0.0,0.0,0.32122999999999996,0.0,0.0,False
+0205,Beja,Beja,1C2,Baixo Alentejo,Alentejo,Continente,114647.55,208,12,0.712,0.0,36.62763,0.0,0.0,False
+0206,Castro Verde,Beja,1C2,Baixo Alentejo,Alentejo,Continente,56944.23,163,4,0.0,0.0,1.68766,0.0,0.0,False
+0207,Cuba,Beja,1C2,Baixo Alentejo,Alentejo,Continente,17208.72,80,4,3.382,0.0,3.08618,0.0,0.0,False
+0208,Ferreira do Alentejo,Beja,1C2,Baixo Alentejo,Alentejo,Continente,64820.68,137,6,0.0,0.0,93.34236000000001,0.0,0.0,False
+0209,Mértola,Beja,1C2,Baixo Alentejo,Alentejo,Continente,129287.34,266,7,0.0,43.7,5.61563,0.0,0.0,False
+0210,Moura,Beja,1C2,Baixo Alentejo,Alentejo,Continente,95845.55,220,6,513.0,0.0,121.04878,0.0,0.0,False
+0211,Odemira,Beja,1C1,Alentejo Litoral,Alentejo,Continente,172060.15,291,14,1.424,0.0,14.49627,7.08,0.0,False
+0212,Ourique,Beja,1C2,Baixo Alentejo,Alentejo,Continente,66331.36,225,5,0.0,0.0,90.13347,0.0,0.0,False
+0213,Serpa,Beja,1C2,Baixo Alentejo,Alentejo,Continente,110563.34,179,6,1.669,0.0,69.92886999999999,0.0,0.0,False
+0214,Vidigueira,Beja,1C2,Baixo Alentejo,Alentejo,Continente,31661.09,125,4,10.08,0.0,3.21471,0.0,0.0,False
+0301,Amares,Braga,112,Cávado,Norte,Continente,8195.41,53,16,0.00575,0.0,5.45612,0.0,0.0,False
+0302,Barcelos,Braga,112,Cávado,Norte,Continente,37890.14,109,65,4.8771700000000004,0.0,46.45506,3.635,0.0,False
+0303,Braga,Braga,112,Cávado,Norte,Continente,18339.95,67,37,4.21,0.0,52.46111,3.24,0.0,False
+0304,Cabeceiras de Basto,Braga,119,Ave,Norte,Continente,24182.16,82,14,2.37392,38.15,2.64547,0.0,0.0,False
+0305,Celorico de Basto,Braga,11C,Tâmega e Sousa,Norte,Continente,18107.02,71,15,2.2439,32.4,4.6841099999999996,1.733,0.0,False
+0306,Esposende,Braga,112,Cávado,Norte,Continente,9540.98,56,14,0.0,0.0,9.051910000000001,0.0,0.0,False
+0307,Fafe,Braga,119,Ave,Norte,Continente,21908.11,77,25,1.23125,100.0,13.61497,45.0,0.0,False
+0308,Guimarães,Braga,119,Ave,Norte,Continente,24099.96,115,55,4.809,0.0,68.78245999999999,33.674,0.0,False
+0309,Póvoa de Lanhoso,Braga,119,Ave,Norte,Continente,13465.29,75,22,21.63679,0.0,5.77822,3.189,0.0,False
+0310,Terras de Bouro,Braga,112,Cávado,Norte,Continente,27746.07,92,14,198.0,0.0,0.93804,0.0,0.0,False
+0311,Vieira do Minho,Braga,119,Ave,Norte,Continente,21644.35,83,16,1249.392,25.25,1.9289100000000001,0.0,0.0,False
+0312,Vila Nova de Famalicão,Braga,119,Ave,Norte,Continente,20159.26,81,39,2.169,0.0,112.87716999999999,37.842,0.0,False
+0313,Vila Verde,Braga,112,Cávado,Norte,Continente,22866.52,81,33,0.02529,0.0,12.3434,0.0,0.0,False
+0314,Vizela,Braga,119,Ave,Norte,Continente,2469.83,34,6,0.0,0.0,6.87508,13.061,0.0,False
+0401,Alfândega da Fé,Bragança,11E,Terras de Trás-os-Montes,Norte,Continente,32194.64,93,12,0.0,0.0,1.26403,0.0,0.0,False
+0402,Bragança,Bragança,11E,Terras de Trás-os-Montes,Norte,Continente,117357.27,199,39,3.648,0.00736,9.729479999999999,0.0,0.0,False
+0403,Carrazeda de Ansiães,Bragança,11D,Douro,Norte,Continente,27924.09,88,14,216.0,0.0,1.7704499999999999,0.0,0.0,False
+0404,Freixo de Espada à Cinta,Bragança,11D,Douro,Norte,Continente,24414.29,101,4,0.0,0.0,1.4787000000000001,0.0,0.0,False
+0405,Macedo de Cavaleiros,Bragança,11E,Terras de Trás-os-Montes,Norte,Continente,69914.08,175,30,0.0,72.0,3.6238699999999997,0.0,0.0,False
+0406,Miranda do Douro,Bragança,11E,Terras de Trás-os-Montes,Norte,Continente,48718.31,146,13,788.7,0.0,2.00666,0.0,0.0,False
+0407,Mirandela,Bragança,11E,Terras de Trás-os-Montes,Norte,Continente,65895.67,149,30,0.966,0.0,4.86819,1.0,0.0,False
+0408,Mogadouro,Bragança,11E,Terras de Trás-os-Montes,Norte,Continente,76064.93,174,21,401.0,4.0,64.04233,0.0,0.0,False
+0409,Torre de Moncorvo,Bragança,11D,Douro,Norte,Continente,53155.67,148,13,189.0,7.6,12.56724,0.0,0.0,False
+0410,Vila Flor,Bragança,11E,Terras de Trás-os-Montes,Norte,Continente,26581.14,92,14,0.0,0.0,3.10484,0.0,0.0,False
+0411,Vimioso,Bragança,11E,Terras de Trás-os-Montes,Norte,Continente,48158.51,130,10,0.0,0.0,1.17613,0.0,0.0,False
+0412,Vinhais,Bragança,11E,Terras de Trás-os-Montes,Norte,Continente,69475.09,158,26,22.449,0.0,1.4022600000000003,0.0,0.0,False
+0501,Belmonte,Castelo Branco,196,Beiras e Serra da Estrela,Centro,Continente,11875.91,59,5,0.0,4.603680000000001,1.1464400000000001,0.0,0.0,False
+0502,Castelo Branco,Castelo Branco,195,Beira Baixa,Centro,Continente,143819.15,256,22,0.0,40.0,59.55977000000001,0.0,0.0,True
+0503,Covilhã,Castelo Branco,196,Beiras e Serra da Estrela,Centro,Continente,55560.06,139,25,7.301,23.0,74.23778,0.0,0.0,True
+0504,Fundão,Castelo Branco,196,Beiras e Serra da Estrela,Centro,Continente,70019.79,193,23,10.002,94.8,164.22278,19.31,0.0,True
+0505,Idanha-a-Nova,Castelo Branco,195,Beira Baixa,Centro,Continente,141633.51,212,13,2.5,0.0,10.888729999999999,0.0,0.0,True
+0506,Oleiros,Castelo Branco,195,Beira Baixa,Centro,Continente,47109.31,148,10,0.0,176.8,2.96185,0.0,0.0,True
+0507,Penamacor,Castelo Branco,195,Beira Baixa,Centro,Continente,56370.69,164,9,6.0,81.9,81.19511999999999,0.0,0.0,True
+0508,Proença-a-Nova,Castelo Branco,195,Beira Baixa,Centro,Continente,39539.96,146,4,0.0,66.6,9.32435,0.0,0.0,True
+0509,Sertã,Castelo Branco,195,Beira Baixa,Centro,Continente,44673.17,126,10,98.001,42.6,6.7944700000000005,3.3,0.0,True
+0510,Vila de Rei,Castelo Branco,195,Beira Baixa,Centro,Continente,19154.6,74,3,0.0,0.0,1.64234,0.0,0.0,True
+0511,Vila Velha de Ródão,Castelo Branco,195,Beira Baixa,Centro,Continente,32991.16,115,4,0.0,2.0,10.00859,62.5,0.0,True
+0601,Arganil,Coimbra,192,Região de Coimbra,Centro,Continente,33283.93,148,14,0.81,219.3,4.43643,0.0,0.0,False
+0602,Cantanhede,Coimbra,192,Região de Coimbra,Centro,Continente,39088.02,132,15,0.0,41.85,32.59698,0.0,0.0,True
+0603,Coimbra,Coimbra,192,Região de Coimbra,Centro,Continente,31939.94,137,18,0.0,0.0,87.1177,6.55,0.0,True
+0604,Condeixa-a-Nova,Coimbra,192,Região de Coimbra,Centro,Continente,13867.47,73,7,0.0,0.0,6.2853,0.0,0.0,True
+0605,Figueira da Foz,Coimbra,192,Região de Coimbra,Centro,Continente,37905.26,107,17,0.0,6.0035,37.176809999999996,1257.169,0.0,True
+0606,Góis,Coimbra,192,Região de Coimbra,Centro,Continente,26330.19,111,4,0.506,65.045,0.44173999999999997,0.0,0.0,True
+0607,Lousã,Coimbra,192,Região de Coimbra,Centro,Continente,13840.01,56,5,0.853,95.4,4.31015,0.3,0.0,True
+0608,Mira,Coimbra,192,Região de Coimbra,Centro,Continente,12403.38,49,4,0.0,0.0,9.92736,0.0,0.0,True
+0609,Miranda do Corvo,Coimbra,192,Região de Coimbra,Centro,Continente,12637.79,73,4,0.0,56.3,1.96255,0.0,0.0,True
+0610,Montemor-o-Velho,Coimbra,192,Região de Coimbra,Centro,Continente,22896.23,99,11,0.0,0.0,13.26215,0.0,0.0,True
+0611,Oliveira do Hospital,Coimbra,192,Região de Coimbra,Centro,Continente,23451.66,102,17,1.492,0.0,5.136839999999999,0.0,0.0,False
+0612,Pampilhosa da Serra,Coimbra,192,Região de Coimbra,Centro,Continente,39646.24,169,8,28.56,118.0,0.45129,0.0,0.0,True
+0613,Penacova,Coimbra,192,Região de Coimbra,Centro,Continente,21673.23,87,8,300.8,46.8,2.8026999999999997,0.0,0.0,True
+0614,Penela,Coimbra,192,Região de Coimbra,Centro,Continente,13480.0,92,4,0.0,36.01,23.40382,0.0,0.0,True
+0615,Soure,Coimbra,192,Região de Coimbra,Centro,Continente,26506.07,116,10,0.0,22.0,40.08603,0.0,0.0,True
+0616,Tábua,Coimbra,192,Região de Coimbra,Centro,Continente,19978.58,83,11,0.8,0.0,45.35438,0.0,0.0,False
+0617,Vila Nova de Poiares,Coimbra,192,Região de Coimbra,Centro,Continente,8445.3,52,4,0.0,0.0,2.6593199999999997,0.0,0.0,True
+0701,Alandroal,Évora,1C4,Alentejo Central,Alentejo,Continente,54267.81,167,4,0.0,0.0,43.31098,0.0,0.0,False
+0702,Arraiolos,Évora,1C4,Alentejo Central,Alentejo,Continente,68374.55,177,6,0.0,0.0,63.169419999999995,0.0,0.0,False
+0703,Borba,Évora,1C4,Alentejo Central,Alentejo,Continente,14518.65,86,4,0.0,0.0,24.49505,0.0,0.0,False
+0704,Estremoz,Évora,1C4,Alentejo Central,Alentejo,Continente,51379.95,187,9,0.0,0.0,31.71316,0.0,0.0,False
+0705,Évora,Évora,1C4,Alentejo Central,Alentejo,Continente,130707.58,300,12,0.0,0.0,74.88292,0.47,0.0,False
+0706,Montemor-o-Novo,Évora,1C4,Alentejo Central,Alentejo,Continente,123296.65,278,10,0.0,0.0,32.97707,0.0,0.0,False
+0707,Mora,Évora,1C4,Alentejo Central,Alentejo,Continente,44395.02,143,4,1.21,0.0,1.81719,0.0,0.0,False
+0708,Mourão,Évora,1C4,Alentejo Central,Alentejo,Continente,27862.98,123,3,0.0,0.0,1.37044,0.0,0.0,False
+0709,Portel,Évora,1C4,Alentejo Central,Alentejo,Continente,60100.57,141,8,0.0,0.0,2.67288,0.0,0.0,False
+0710,Redondo,Évora,1C4,Alentejo Central,Alentejo,Continente,36950.87,127,2,0.0,0.0,2.70969,0.0,0.0,False
+0711,Reguengos de Monsaraz,Évora,1C4,Alentejo Central,Alentejo,Continente,46399.72,114,4,0.0,0.0,6.06751,0.0,0.0,False
+0712,Vendas Novas,Évora,1C4,Alentejo Central,Alentejo,Continente,22238.88,89,2,0.0,0.0,14.21452,0.0,0.0,False
+0713,Viana do Alentejo,Évora,1C4,Alentejo Central,Alentejo,Continente,39367.29,130,3,0.0,0.0,2.37097,0.0,0.0,False
+0714,Vila Viçosa,Évora,1C4,Alentejo Central,Alentejo,Continente,19485.89,114,4,0.0,0.0,3.52096,0.0,0.0,False
+0801,Albufeira,Faro,150,Algarve,Algarve,Continente,14066.42,82,4,0.0,0.0,68.2593,0.0,0.0,False
+0802,Alcoutim,Faro,150,Algarve,Algarve,Continente,57536.33,170,4,0.0,0.0,342.82347999999996,0.0,0.0,False
+0803,Aljezur,Faro,150,Algarve,Algarve,Continente,32349.95,147,4,0.0,52.15368,17.046740000000003,0.0,0.0,False
+0804,Castro Marim,Faro,150,Algarve,Algarve,Continente,30084.37,102,4,0.0,0.0,2.98842,0.0,0.0,False
+0805,Faro,Faro,150,Algarve,Algarve,Continente,20256.79,98,5,0.0,0.0,27.69877,0.0,0.0,False
+0806,Lagoa,Faro,150,Algarve,Algarve,Continente,8825.45,58,4,0.0,4.0,9.32639,0.0,0.0,False
+0807,Lagos,Faro,150,Algarve,Algarve,Continente,21299.27,88,5,0.641,68.4,56.16085999999999,0.05,0.0,False
+0808,Loulé,Faro,150,Algarve,Algarve,Continente,76366.91,209,11,0.0,0.00368,34.0686,1.2,0.0,False
+0809,Monchique,Faro,150,Algarve,Algarve,Continente,39530.43,142,3,0.0,10.0,1.43566,0.0,0.0,False
+0810,Olhão,Faro,150,Algarve,Algarve,Continente,13086.38,60,5,0.0,0.0,7.093679999999999,0.0,0.0,False
+0811,Portimão,Faro,150,Algarve,Algarve,Continente,18206.29,83,3,0.0,0.0,60.74291,3.68,0.0,False
+0812,São Brás de Alportel,Faro,150,Algarve,Algarve,Continente,15336.92,87,1,0.0,0.0,3.2229300000000003,0.856,0.0,False
+0813,Silves,Faro,150,Algarve,Algarve,Continente,68006.23,167,8,0.0,6.0,69.10998,0.0,0.0,False
+0814,Tavira,Faro,150,Algarve,Algarve,Continente,60696.7,161,8,0.0,66.7,8.73393,0.0,0.0,False
+0815,Vila do Bispo,Faro,150,Algarve,Algarve,Continente,17906.06,97,4,0.0,29.922,1.85403,0.0,0.0,False
+0816,Vila Real de Santo António,Faro,150,Algarve,Algarve,Continente,6125.0,61,3,0.0,0.0,2.7516599999999998,0.0,0.0,False
+0901,Aguiar da Beira,Guarda,194,Viseu Dão Lafões,Centro,Continente,20676.57,67,10,0.0,6.0,3.62185,0.0,0.0,False
+0902,Almeida,Guarda,196,Beiras e Serra da Estrela,Centro,Continente,51798.46,119,16,0.118,0.00368,1.74842,0.0,0.0,False
+0903,Celorico da Beira,Guarda,196,Beiras e Serra da Estrela,Centro,Continente,24721.63,81,16,0.0,60.70368,4.818059999999999,0.0,0.0,False
+0904,Figueira de Castelo Rodrigo,Guarda,196,Beiras e Serra da Estrela,Centro,Continente,50857.46,112,10,10.328,0.0,1.35296,0.0,0.0,False
+0905,Fornos de Algodres,Guarda,196,Beiras e Serra da Estrela,Centro,Continente,13145.05,79,12,0.0,2.0,0.77118,0.0,0.0,False
+0906,Gouveia,Guarda,196,Beiras e Serra da Estrela,Centro,Continente,30061.17,98,16,0.00517,0.0,2.7062199999999996,0.0,0.0,False
+0907,Guarda,Guarda,196,Beiras e Serra da Estrela,Centro,Continente,71209.58,162,43,32.336,181.569,9.03797,0.0,0.0,False
+0908,Manteigas,Guarda,196,Beiras e Serra da Estrela,Centro,Continente,12197.55,65,4,6.825,0.0,0.19474,0.0,0.0,False
+0909,Mêda,Guarda,196,Beiras e Serra da Estrela,Centro,Continente,28604.92,100,11,0.22,11.503,0.87978,0.0,0.0,False
+0910,Pinhel,Guarda,196,Beiras e Serra da Estrela,Centro,Continente,48452.12,156,18,6.98,25.2069,2.48515,0.0,0.0,False
+0911,Sabugal,Guarda,196,Beiras e Serra da Estrela,Centro,Continente,82269.82,182,30,0.0,179.56345000000002,10.78974,0.0,0.0,False
+0912,Seia,Guarda,196,Beiras e Serra da Estrela,Centro,Continente,43568.83,118,24,79.801,68.303,7.81517,0.0,0.0,False
+0913,Trancoso,Guarda,196,Beiras e Serra da Estrela,Centro,Continente,36152.47,120,21,0.00575,93.51198,3.1031500000000003,0.0,0.0,False
+0914,Vila Nova de Foz Côa,Guarda,11D,Douro,Norte,Continente,39815.18,125,14,173.784,0.0,2.0793199999999996,0.0,0.0,False
+1001,Alcobaça,Leiria,1D1,Oeste,Oeste e Vale do Tejo,Continente,40814.09,168,13,0.0,10.0055,28.693279999999998,1.519,0.0,True
+1002,Alvaiázere,Leiria,193,Região de Leiria,Centro,Continente,16047.76,74,5,0.0,21.6,1.1186399999999999,0.0,0.0,True
+1003,Ansião,Leiria,193,Região de Leiria,Centro,Continente,17609.42,83,6,0.0,6.0,4.22849,0.0,0.0,True
+1004,Batalha,Leiria,193,Região de Leiria,Centro,Continente,10341.6,64,4,0.0,45.00368,11.63685,0.0,0.0,True
+1005,Bombarral,Leiria,1D1,Oeste,Oeste e Vale do Tejo,Continente,9128.55,61,4,0.0,0.0025,5.97677,0.0,0.0,True
+1006,Caldas da Rainha,Leiria,1D1,Oeste,Oeste e Vale do Tejo,Continente,25569.47,106,12,0.0,10.0,15.64275,0.0,0.0,True
+1007,Castanheira de Pêra,Leiria,193,Região de Leiria,Centro,Continente,6677.45,45,1,0.046,71.71368,0.6456900000000001,0.0,0.0,True
+1008,Figueiró dos Vinhos,Leiria,193,Região de Leiria,Centro,Continente,17344.0,106,4,0.0,0.0,1.25537,0.0,0.0,True
+1009,Leiria,Leiria,193,Região de Leiria,Centro,Continente,56508.87,158,20,0.00368,8.21331,117.94985000000001,7.26,0.0,True
+1010,Marinha Grande,Leiria,193,Região de Leiria,Centro,Continente,18725.19,74,3,0.0,0.0,32.60083,0.0,0.0,True
+1011,Nazaré,Leiria,1D1,Oeste,Oeste e Vale do Tejo,Continente,8243.43,59,3,0.0,12.0,5.152489999999999,0.0,0.0,True
+1012,Óbidos,Leiria,1D1,Oeste,Oeste e Vale do Tejo,Continente,14155.44,73,7,0.0,0.020649999999999998,9.08801,0.0,0.0,True
+1013,Pedrógão Grande,Leiria,193,Região de Leiria,Centro,Continente,12874.75,69,3,50.0,0.0,1.44431,0.0,0.0,True
+1014,Peniche,Leiria,1D1,Oeste,Oeste e Vale do Tejo,Continente,7754.98,61,4,0.0,25.72794,6.90264,0.0,0.0,True
+1015,Pombal,Leiria,193,Região de Leiria,Centro,Continente,62600.28,135,17,0.0,24.0,57.281839999999995,28.086,0.0,True
+1016,Porto de Mós,Leiria,193,Região de Leiria,Centro,Continente,26183.41,97,10,0.0,96.9,15.3414,7.53,0.0,True
+1101,Alenquer,Lisboa,1D1,Oeste,Oeste e Vale do Tejo,Continente,30421.92,101,11,0.0,28.01423,301.58477,1210.8,0.0,False
+1102,Arruda dos Vinhos,Lisboa,1D1,Oeste,Oeste e Vale do Tejo,Continente,7795.93,73,4,0.0,13.48794,3.69153,0.0,0.0,False
+1103,Azambuja,Lisboa,1D3,Lezíria do Tejo,Oeste e Vale do Tejo,Continente,26265.65,121,7,0.0,0.00368,290.6568,0.0,0.0,False
+1104,Cadaval,Lisboa,1D1,Oeste,Oeste e Vale do Tejo,Continente,17489.3,64,7,0.0,12.01068,7.4945900000000005,3.165,0.0,True
+1105,Cascais,Lisboa,1A0,Grande Lisboa,Grande Lisboa,Continente,9740.17,72,4,0.0,0.0096,29.64407,3.9,0.0,False
+1106,Lisboa,Lisboa,1A0,Grande Lisboa,Grande Lisboa,Continente,10005.43,50,24,0.0,0.01472,32.39002,14.882,0.0,False
+1107,Loures,Lisboa,1A0,Grande Lisboa,Grande Lisboa,Continente,16723.99,90,10,0.0,54.94,51.60156,74.142,0.0,False
+1108,Lourinhã,Lisboa,1D1,Oeste,Oeste e Vale do Tejo,Continente,14717.2,69,9,0.0,57.64173,10.20856,0.0,0.0,True
+1109,Mafra,Lisboa,1A0,Grande Lisboa,Grande Lisboa,Continente,29165.5,126,11,0.0,30.16271,29.59553,5.484,0.0,False
+1110,Oeiras,Lisboa,1A0,Grande Lisboa,Grande Lisboa,Continente,4588.31,43,5,0.0,0.00172,23.07008,0.0,0.0,False
+1111,Sintra,Lisboa,1A0,Grande Lisboa,Grande Lisboa,Continente,31922.73,115,15,0.0,14.01934,58.286350000000006,0.0,0.0,False
+1112,Sobral de Monte Agraço,Lisboa,1D1,Oeste,Oeste e Vale do Tejo,Continente,5210.32,68,3,0.0,41.50368,2.85796,0.0,0.0,False
+1113,Torres Vedras,Lisboa,1D1,Oeste,Oeste e Vale do Tejo,Continente,40714.89,117,15,0.0,115.3184,33.15296,11.29,0.0,True
+1114,Vila Franca de Xira,Lisboa,1A0,Grande Lisboa,Grande Lisboa,Continente,31819.39,137,6,0.0,6.61398,36.5725,2.502,0.0,False
+1115,Amadora,Lisboa,1A0,Grande Lisboa,Grande Lisboa,Continente,2378.47,30,6,0.0,0.0,11.26551,4.872,0.0,False
+1116,Odivelas,Lisboa,1A0,Grande Lisboa,Grande Lisboa,Continente,2654.36,32,4,0.0,0.0015,8.29914,0.0,0.0,False
+1201,Alter do Chão,Portalegre,1C3,Alto Alentejo,Alentejo,Continente,36206.62,108,4,0.0,0.0,2.2856400000000003,0.0,0.0,False
+1202,Arronches,Portalegre,1C3,Alto Alentejo,Alentejo,Continente,31464.72,97,3,0.0,0.00368,0.5201,0.0,0.0,False
+1203,Avis,Portalegre,1C3,Alto Alentejo,Alentejo,Continente,60596.51,178,6,6.0,0.0,3.49315,1.052,0.0,False
+1204,Campo Maior,Portalegre,1C3,Alto Alentejo,Alentejo,Continente,24720.16,76,3,0.535,0.0,4.07675,0.0,0.0,False
+1205,Castelo de Vide,Portalegre,1C3,Alto Alentejo,Alentejo,Continente,26491.24,102,4,0.0,0.0,23.832069999999998,0.0,0.0,False
+1206,Crato,Portalegre,1C3,Alto Alentejo,Alentejo,Continente,39806.88,128,4,0.0,0.0,0.7014600000000001,0.0,0.0,False
+1207,Elvas,Portalegre,1C3,Alto Alentejo,Alentejo,Continente,63128.86,148,8,0.0,0.0,56.425869999999996,0.0,0.0,False
+1208,Fronteira,Portalegre,1C3,Alto Alentejo,Alentejo,Continente,24859.58,103,3,0.0,0.0,7.76109,0.0,0.0,False
+1209,Gavião,Portalegre,1C3,Alto Alentejo,Alentejo,Continente,29459.45,100,4,0.0,0.0,143.20294,0.0,0.0,False
+1210,Marvão,Portalegre,1C3,Alto Alentejo,Alentejo,Continente,15489.9,68,4,0.0,0.0,0.5255299999999999,0.0,0.0,False
+1211,Monforte,Portalegre,1C3,Alto Alentejo,Alentejo,Continente,42024.82,120,4,0.0,0.0,189.83166,0.0,0.0,False
+1212,Nisa,Portalegre,1C3,Alto Alentejo,Alentejo,Continente,57567.84,154,7,129.999,0.0,51.02568,0.0,0.0,False
+1213,Ponte de Sor,Portalegre,1C3,Alto Alentejo,Alentejo,Continente,83982.1,178,7,3.2,0.0,6.402609999999999,0.0,0.0,False
+1214,Portalegre,Portalegre,1C3,Alto Alentejo,Alentejo,Continente,44713.64,122,7,0.0,8.2,9.65341,1.2,0.0,False
+1215,Sousel,Portalegre,1C3,Alto Alentejo,Alentejo,Continente,27932.18,119,4,0.0,0.0,3.4936400000000005,0.0,0.0,False
+1301,Amarante,Porto,11C,Tâmega e Sousa,Norte,Continente,30133.15,118,26,3.93145,20.603450000000002,8.43733,0.0,0.0,False
+1302,Baião,Porto,11C,Tâmega e Sousa,Norte,Continente,17452.83,74,14,3.97034,44.10368,1.85798,0.0,0.0,False
+1303,Felgueiras,Porto,11C,Tâmega e Sousa,Norte,Continente,11573.75,58,20,4.85445,0.0,26.17344,0.0,0.0,False
+1304,Gondomar,Porto,11A,Área Metropolitana do Porto,Norte,Continente,13191.76,80,7,0.0,0.0,16.71914,1060.48,0.0,False
+1305,Lousada,Porto,11C,Tâmega e Sousa,Norte,Continente,9608.01,56,16,0.0,0.0,10.827020000000001,1.5,0.0,False
+1306,Maia,Porto,11A,Área Metropolitana do Porto,Norte,Continente,8295.39,70,10,0.0,0.0011,39.898785,33.683,0.0,False
+1307,Marco de Canaveses,Porto,11C,Tâmega e Sousa,Norte,Continente,20188.98,95,17,146.00172,3.34,36.28876,0.0,0.0,False
+1308,Matosinhos,Porto,11A,Área Metropolitana do Porto,Norte,Continente,6241.97,59,10,0.0,0.0,22.696720000000003,13.734,0.0,False
+1309,Paços de Ferreira,Porto,11C,Tâmega e Sousa,Norte,Continente,7099.29,46,16,0.0,0.0,40.8199,0.0,0.0,False
+1310,Paredes,Porto,11A,Área Metropolitana do Porto,Norte,Continente,15675.69,79,18,4.732,0.0025,57.50891,0.0,0.0,False
+1311,Penafiel,Porto,11C,Tâmega e Sousa,Norte,Continente,21224.27,85,28,0.00575,11.4031,16.28542,0.752,0.0,False
+1312,Porto,Porto,11A,Área Metropolitana do Porto,Norte,Continente,4142.02,36,7,0.0,0.0,18.78225,16.445,0.0,False
+1313,Póvoa de Varzim,Porto,11A,Área Metropolitana do Porto,Norte,Continente,8220.59,63,12,0.115,0.0,13.81716,0.0,0.3,False
+1314,Santo Tirso,Porto,11A,Área Metropolitana do Porto,Norte,Continente,13655.52,69,14,5.828,0.0,30.79673,15.4,0.0,False
+1315,Valongo,Porto,11A,Área Metropolitana do Porto,Norte,Continente,7512.45,53,5,0.0,0.0,16.722849999999998,0.0,0.0,False
+1316,Vila do Conde,Porto,11A,Área Metropolitana do Porto,Norte,Continente,14902.77,68,25,1.105,0.0024,23.821984999999998,0.796,0.0,False
+1317,Vila Nova de Gaia,Porto,11A,Área Metropolitana do Porto,Norte,Continente,16846.43,77,24,105.612,0.00175,47.04914,2.669,0.0,False
+1318,Trofa,Porto,11A,Área Metropolitana do Porto,Norte,Continente,7200.3,43,6,0.0,0.0,21.59332,0.0,0.0,False
+1401,Abrantes,Santarém,1D2,Médio Tejo,Oeste e Vale do Tejo,Continente,71469.08,183,13,0.0,0.0,10.735430000000001,845.16,0.0,True
+1402,Alcanena,Santarém,1D2,Médio Tejo,Oeste e Vale do Tejo,Continente,12732.86,85,7,0.0,0.0034500000000000004,23.31957,0.0,0.0,True
+1403,Almeirim,Santarém,1D3,Lezíria do Tejo,Oeste e Vale do Tejo,Continente,22212.05,84,4,0.0,0.0034500000000000004,24.82142,1.063,0.0,False
+1404,Alpiarça,Santarém,1D3,Lezíria do Tejo,Oeste e Vale do Tejo,Continente,9536.33,46,1,0.0,0.0,5.36656,0.0,0.0,False
+1405,Benavente,Santarém,1D3,Lezíria do Tejo,Oeste e Vale do Tejo,Continente,52138.39,124,4,0.0,0.003,43.75599,0.0,0.0,False
+1406,Cartaxo,Santarém,1D3,Lezíria do Tejo,Oeste e Vale do Tejo,Continente,15817.28,72,6,0.0,0.0036,26.92429,0.0,0.0,False
+1407,Chamusca,Santarém,1D3,Lezíria do Tejo,Oeste e Vale do Tejo,Continente,74589.61,145,5,0.0,0.0,7.82099,4.763,0.0,False
+1408,Constância,Santarém,1D2,Médio Tejo,Oeste e Vale do Tejo,Continente,8036.58,51,3,0.0,0.0,2.21244,41.585,0.0,True
+1409,Coruche,Santarém,1D3,Lezíria do Tejo,Oeste e Vale do Tejo,Continente,111572.03,231,8,0.0,0.0034500000000000004,29.1075,0.0,0.0,False
+1410,Entroncamento,Santarém,1D2,Médio Tejo,Oeste e Vale do Tejo,Continente,1372.81,17,2,0.0,0.0,3.79732,3.124,0.0,True
+1411,Ferreira do Zêzere,Santarém,1D2,Médio Tejo,Oeste e Vale do Tejo,Continente,19038.03,94,7,0.0,0.0,5.04957,0.0,0.0,True
+1412,Golegã,Santarém,1D3,Lezíria do Tejo,Oeste e Vale do Tejo,Continente,8431.67,49,3,0.0,0.0,5.19883,0.0,0.0,True
+1413,Mação,Santarém,1D2,Médio Tejo,Oeste e Vale do Tejo,Continente,39997.98,147,6,121.7,25.55,13.886379999999999,0.0,0.0,True
+1414,Rio Maior,Santarém,1D3,Lezíria do Tejo,Oeste e Vale do Tejo,Continente,27276.45,99,10,0.0,121.0,36.51639,0.0,0.0,True
+1415,Salvaterra de Magos,Santarém,1D3,Lezíria do Tejo,Oeste e Vale do Tejo,Continente,24393.2,73,6,0.0,0.0,62.85569,0.0,0.0,False
+1416,Santarém,Santarém,1D3,Lezíria do Tejo,Oeste e Vale do Tejo,Continente,55253.58,180,19,0.0,0.0,264.2576,1.6,0.0,True
+1417,Sardoal,Santarém,1D2,Médio Tejo,Oeste e Vale do Tejo,Continente,9214.72,52,4,0.0,0.0,0.7050299999999999,0.0,0.0,True
+1418,Tomar,Santarém,1D2,Médio Tejo,Oeste e Vale do Tejo,Continente,35120.44,116,12,141.57,0.00736,24.99897,0.0,0.0,True
+1419,Torres Novas,Santarém,1D2,Médio Tejo,Oeste e Vale do Tejo,Continente,26999.68,86,10,0.0,0.0,18.66314,7.74,0.0,True
+1420,Vila Nova da Barquinha,Santarém,1D2,Médio Tejo,Oeste e Vale do Tejo,Continente,4952.97,46,4,0.0,0.0,2.43296,0.0,0.0,True
+1421,Ourém,Santarém,1D2,Médio Tejo,Oeste e Vale do Tejo,Continente,41668.0,128,16,0.0,22.010810000000003,25.595105000000004,0.0,0.0,True
+1501,Alcácer do Sal,Setúbal,1C1,Alentejo Litoral,Alentejo,Continente,149987.3,213,6,2.98,0.0,24.424599999999998,0.0,0.0,False
+1502,Alcochete,Setúbal,1B0,Península de Setúbal,Península de Setúbal,Continente,12836.48,106,3,0.0,0.0,68.75797999999999,0.0,0.0,False
+1503,Almada,Setúbal,1B0,Península de Setúbal,Península de Setúbal,Continente,7000.89,66,5,0.0,0.0,16.768990000000002,10.283,0.0,False
+1504,Barreiro,Setúbal,1B0,Península de Setúbal,Península de Setúbal,Continente,3639.07,46,4,0.0,0.0,7.13704,28.833,0.0,False
+1505,Grândola,Setúbal,1C1,Alentejo Litoral,Alentejo,Continente,82593.66,227,4,0.0,0.0,24.553720000000002,0.0,0.0,False
+1506,Moita,Setúbal,1B0,Península de Setúbal,Península de Setúbal,Continente,5525.98,42,4,0.0,0.0,6.49662,0.0,0.0,False
+1507,Montijo,Setúbal,1B0,Península de Setúbal,Península de Setúbal,Continente,34861.64,149,5,0.0,0.0,42.05505,0.0,0.0,False
+1508,Palmela,Setúbal,1B0,Península de Setúbal,Península de Setúbal,Continente,46512.01,157,4,0.0,0.0,154.35177,5.069,0.0,False
+1509,Santiago do Cacém,Setúbal,1C1,Alentejo Litoral,Alentejo,Continente,105969.29,214,9,0.0,0.0,28.39063,1.955,0.0,False
+1510,Seixal,Setúbal,1B0,Península de Setúbal,Península de Setúbal,Continente,9545.17,50,6,0.0,0.0,43.30336,4.336,0.0,False
+1511,Sesimbra,Setúbal,1B0,Península de Setúbal,Península de Setúbal,Continente,19571.75,87,3,0.0,0.0,9.79801,0.46,0.0,False
+1512,Setúbal,Setúbal,1B0,Península de Setúbal,Península de Setúbal,Continente,23032.5,101,5,0.0,0.0,54.394259999999996,194.029,0.0,False
+1513,Sines,Setúbal,1C1,Alentejo Litoral,Alentejo,Continente,20330.17,112,2,0.0,18.607680000000002,56.496050000000004,310.306,0.0,False
+1601,Arcos de Valdevez,Viana do Castelo,111,Alto Minho,Norte,Continente,44759.64,109,36,0.0092,18.1,5.709770000000001,0.0,0.0,False
+1602,Caminha,Viana do Castelo,111,Alto Minho,Norte,Continente,13652.14,67,14,0.0,46.71023,2.17931,0.0,0.0,False
+1603,Melgaço,Viana do Castelo,111,Alto Minho,Norte,Continente,23824.58,102,13,0.01034,143.60368,1.1688000000000003,0.0,0.0,False
+1604,Monção,Viana do Castelo,111,Alto Minho,Norte,Continente,21130.85,71,24,0.0,87.40344999999999,5.31126,0.0,0.0,False
+1605,Paredes de Coura,Viana do Castelo,111,Alto Minho,Norte,Continente,13818.59,57,16,4.577,20.00345,2.7062999999999997,0.0,0.0,False
+1606,Ponte da Barca,Viana do Castelo,111,Alto Minho,Norte,Continente,18211.37,83,17,652.0,0.0,1.30626,0.0,0.0,False
+1607,Ponte de Lima,Viana do Castelo,111,Alto Minho,Norte,Continente,32025.46,98,41,0.93568,0.0,9.47179,0.0,0.0,False
+1608,Valença,Viana do Castelo,111,Alto Minho,Norte,Continente,11712.86,47,11,0.0,36.4,2.95967,0.537,0.0,False
+1609,Viana do Castelo,Viana do Castelo,111,Alto Minho,Norte,Continente,31902.01,98,30,0.0,64.299,23.0743,105.065,0.0,False
+1610,Vila Nova de Cerveira,Viana do Castelo,111,Alto Minho,Norte,Continente,10846.66,53,11,8.661,12.2,4.2243900000000005,0.0,0.0,False
+1701,Alijó,Vila Real,11D,Douro,Norte,Continente,29759.89,97,14,270.0,0.0,2.38321,0.0,0.0,False
+1702,Boticas,Vila Real,11B,Alto Tâmega e Barroso,Norte,Continente,32195.66,122,10,6.4,67.2,2.47971,1.04,0.0,False
+1703,Chaves,Vila Real,11B,Alto Tâmega e Barroso,Norte,Continente,59122.95,166,39,0.564,3.22278,8.71782,0.0,0.0,False
+1704,Mesão Frio,Vila Real,11D,Douro,Norte,Continente,2664.87,35,5,0.0,0.0,0.27019,0.0,0.0,False
+1705,Mondim de Basto,Vila Real,119,Ave,Norte,Continente,17207.52,70,6,0.0,45.8,0.73211,0.0,0.0,False
+1706,Montalegre,Vila Real,11B,Alto Tâmega e Barroso,Norte,Continente,80545.71,195,25,211.619,162.0,1.54436,0.0,0.0,False
+1707,Murça,Vila Real,11D,Douro,Norte,Continente,18937.11,93,7,0.0,0.0,1.31512,0.0,0.0,False
+1708,Peso da Régua,Vila Real,11D,Douro,Norte,Continente,9486.01,81,9,156.0,0.0,2.2727000000000004,0.0,0.0,False
+1709,Ribeira de Pena,Vila Real,11B,Alto Tâmega e Barroso,Norte,Continente,21745.98,98,5,150.243,44.35,0.77805,0.0,0.0,False
+1710,Sabrosa,Vila Real,11D,Douro,Norte,Continente,15692.45,91,12,0.0,0.0,1.31964,0.0,0.0,False
+1711,Santa Marta de Penaguião,Vila Real,11D,Douro,Norte,Continente,6928.13,67,9,0.0,0.0,0.8127000000000001,0.0,0.0,False
+1712,Valpaços,Vila Real,11B,Alto Tâmega e Barroso,Norte,Continente,54873.93,148,25,21.06,29.9,37.96858,0.0,0.0,False
+1713,Vila Pouca de Aguiar,Vila Real,11B,Alto Tâmega e Barroso,Norte,Continente,43706.62,110,14,1050.268,243.60344,3.72235,0.0,0.0,False
+1714,Vila Real,Vila Real,11D,Douro,Norte,Continente,37880.28,120,20,20.291,77.65610000000001,9.178799999999999,0.74,0.0,False
+1801,Armamar,Viseu,11D,Douro,Norte,Continente,11723.73,61,14,0.865,43.9,3.3694499999999996,0.0,0.0,False
+1802,Carregal do Sal,Viseu,194,Viseu Dão Lafões,Centro,Continente,11689.21,56,5,0.0,0.0,3.67508,0.0,0.0,False
+1803,Castro Daire,Viseu,194,Viseu Dão Lafões,Centro,Continente,37904.13,147,16,16.801,181.3,3.98939,0.0,0.0,False
+1804,Cinfães,Viseu,11C,Tâmega e Sousa,Norte,Continente,23928.76,93,14,187.088,153.2,1.46779,0.0,0.0,False
+1805,Lamego,Viseu,11D,Douro,Norte,Continente,16542.11,82,18,24.5,90.75,5.158720000000001,0.628,0.0,False
+1806,Mangualde,Viseu,194,Viseu Dão Lafões,Centro,Continente,21925.56,85,12,2.912,0.0,5.39276,12.6,0.0,False
+1807,Moimenta da Beira,Viseu,11D,Douro,Norte,Continente,21996.9,88,16,0.0,122.6,128.40391,0.0,0.0,False
+1808,Mortágua,Viseu,192,Região de Coimbra,Centro,Continente,25117.82,82,7,0.0,24.00345,7.857990000000001,9.0,0.0,False
+1809,Nelas,Viseu,194,Viseu Dão Lafões,Centro,Continente,12571.48,55,7,0.819,0.0,5.0814200000000005,0.0,0.0,False
+1810,Oliveira de Frades,Viseu,194,Viseu Dão Lafões,Centro,Continente,14534.62,103,8,74.7,40.9,10.85961,0.0,0.0,False
+1811,Penalva do Castelo,Viseu,194,Viseu Dão Lafões,Centro,Continente,13433.92,62,11,0.0,0.0,1.3057699999999999,0.0,0.0,False
+1812,Penedono,Viseu,11D,Douro,Norte,Continente,13370.75,64,7,0.0,17.8,0.51679,0.0,0.0,False
+1813,Resende,Viseu,11C,Tâmega e Sousa,Norte,Continente,12334.93,58,11,5.554,51.8,1.7207199999999998,0.0,0.0,False
+1814,Santa Comba Dão,Viseu,194,Viseu Dão Lafões,Centro,Continente,11194.77,60,6,0.0,0.0,3.3303499999999997,2.048,0.0,False
+1815,São João da Pesqueira,Viseu,11D,Douro,Norte,Continente,26610.85,100,11,0.0,9.2,8.61882,0.0,0.0,False
+1816,São Pedro do Sul,Viseu,194,Viseu Dão Lafões,Centro,Continente,34895.09,123,14,20.094,115.4,4.74418,0.0,0.0,False
+1817,Sátão,Viseu,194,Viseu Dão Lafões,Centro,Continente,20194.11,78,9,0.0,0.0,3.87274,0.0,0.0,False
+1818,Sernancelhe,Viseu,11D,Douro,Norte,Continente,22861.22,99,13,0.0,87.4,2.21822,0.0,0.0,False
+1819,Tabuaço,Viseu,11D,Douro,Norte,Continente,13385.67,70,13,66.16,80.5,0.6567799999999999,0.0,0.0,False
+1820,Tarouca,Viseu,11D,Douro,Norte,Continente,10008.49,73,9,6.825,52.2,2.20759,0.0,0.0,False
+1821,Tondela,Viseu,194,Viseu Dão Lafões,Centro,Continente,37121.73,108,22,10.581,65.5,18.83911,3.468,0.0,False
+1822,Vila Nova de Paiva,Viseu,194,Viseu Dão Lafões,Centro,Continente,17553.28,69,5,3.64,79.3,1.8528,0.0,0.0,False
+1823,Viseu,Viseu,194,Viseu Dão Lafões,Centro,Continente,50710.14,123,25,13.049,12.3,34.23277,21.192,0.0,False
+1824,Vouzela,Viseu,194,Viseu Dão Lafões,Centro,Continente,19369.46,76,9,5.687,47.6,7.75755,0.0,0.0,False

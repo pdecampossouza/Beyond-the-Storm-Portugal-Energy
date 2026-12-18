@@ -1,0 +1,13 @@
+event,reference,response,loss_gwh,matched_hourly_gwh,pooled_cap_gwh,overlap_fraction,temporal_mismatch_gwh
+Kristin,previous_day,hydro,23.412000,3.599500,3.678500,0.153746,0.079000
+Kristin,previous_day,generation,23.412000,9.020500,9.400000,0.385294,0.379500
+Kristin,previous_3day_mean,hydro,21.106333,5.263167,5.797167,0.249364,0.534000
+Kristin,previous_3day_mean,generation,21.106333,10.484833,12.976833,0.496762,2.492000
+Kristin,previous_3day_median,hydro,23.643000,4.638000,4.638000,0.196168,0.000000
+Kristin,previous_3day_median,generation,23.643000,10.714500,11.813000,0.453179,1.098500
+Bruna–Charles,previous_day,hydro,31.503000,18.719000,20.688000,0.594197,1.969000
+Bruna–Charles,previous_day,generation,31.503000,23.605000,27.379000,0.749294,3.774000
+Bruna–Charles,previous_3day_mean,hydro,45.535833,28.413833,28.863667,0.623988,0.449833
+Bruna–Charles,previous_3day_mean,generation,45.535833,34.329667,35.876167,0.753904,1.546500
+Bruna–Charles,previous_3day_median,hydro,48.748000,28.273500,28.652500,0.579993,0.379000
+Bruna–Charles,previous_3day_median,generation,48.748000,34.062500,35.656500,0.698747,1.594000

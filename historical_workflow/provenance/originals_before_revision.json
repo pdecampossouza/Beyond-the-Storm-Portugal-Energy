@@ -1,0 +1,1152 @@
+{
+  "sources": [
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision",
+    "/mnt/data/Beyond_the_Storm_targeted_revision.zip",
+    "/mnt/data/Beyond_the_Storm_E9_highwind_drift.zip",
+    "/mnt/data/dgeg-epc-2000-2025.xlsx",
+    "/mnt/data/CAOP_Continente_2025-gpkg.zip",
+    "/mnt/data/E_REDES_Coleta_e_Diagnostico_v1 1.zip"
+  ],
+  "entries": {
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/FINAL_CLAIM_CHECK.md": [
+      "sha256",
+      "6157c46dbd2350c9227b0cbc6350ddc4155e7271e528224855248019e00fa2d9"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/Highlights.txt": [
+      "sha256",
+      "309b1c5306d0ee87afea8861149df4628e9000e2003e6ae68e1e6dd2daaf4fda"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/METHODS_TRACEABILITY.md": [
+      "sha256",
+      "e1517c3175ae3107f068fbdd2ec31cea9fef62ab63502477256ff41042608426"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/README.md": [
+      "sha256",
+      "b43db225633bb0622accfa5b35e9fb3a7e890e65b7b1850f148b9a78b4b20205"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/RESULTS_TRACEABILITY.md": [
+      "sha256",
+      "158735d16f259640f430bf6e011c6a0dc0bc0eb250be08a9d3c249085ce39f7f"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/REVIEWER_REPORT.md": [
+      "sha256",
+      "b82226e4c093290e5f78d45d0cb6dfb81d58f9fe82cb4786afdb8002aaad3947"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/REVISION_LOG.md": [
+      "sha256",
+      "eb062705fb99dd4000163ab2d081796e571fa13cd8c8f48950d6e2f8ce8b00cb"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/SHAP_TRACEABILITY.md": [
+      "sha256",
+      "5bc9bebeb106e204f94c756144433dc79c97a6e3b23afd7afd08ae3b0f1c4dcd"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/UNRESOLVED_AUTHOR_DECISIONS.md": [
+      "sha256",
+      "24fb55d37258c6922d1bb15f72a380faa3de746799bda91e324c79103739c7e5"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/abstract.tex": [
+      "sha256",
+      "644ec2379700038faeebe934d55466b246746bd0b2c6055481375f95b06c3c43"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/audit/doi_metadata.csv": [
+      "sha256",
+      "53b0e0261bbd75fadbe173830ea5bb09fbb3678b9c575bbd87aec84266e50d28"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/audit/e7_replay.csv": [
+      "sha256",
+      "abff5a9d0e36ee8ff8178d8d3bc62c97435a7758767d79f2a2fac39f968922cf"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/audit/e8_replay.csv": [
+      "sha256",
+      "e6b3455832a04396410224ef0deb6921ee438cbcec48f061362c2b14dd416c7d"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/audit/mark_review.py": [
+      "sha256",
+      "4674fc16edcf3a5dc655655f1e2240dda962d58fefa4c2f4dc19030e4e2e365a"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/audit/numeric_checks.csv": [
+      "sha256",
+      "a4fef5be67f54aefb05a1cea30b321f12a193d8e5a6729a33fd3648d1d299572"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/audit/recalculate.py": [
+      "sha256",
+      "1ad9cbedf62dc0baba34e82f581004e19f48458cf797a58d7a9cf00682aa1635"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/audit/review_source_manifest.json": [
+      "sha256",
+      "f869e10f2c567f225ce9baf88b4e1308cd8e65a1cdc2675ce73fe41f0979dbe2"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/audit/shap_replay.csv": [
+      "sha256",
+      "a9c1ff98643b65fdf2a15506506ac72bea9585ca16cd61883f9261ce29ea83f7"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/audit/shap_replay_details.json": [
+      "sha256",
+      "9f12ca8837f5e4ceff36b84071fa80a59635b3815b430dc663415f422dd1fe5e"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/conclusions.tex": [
+      "sha256",
+      "ae650f42465d00eb1901f0b51a36852767569a2a035bfb400d4f269997ed292d"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/context_monthly_voltage_twh.csv": [
+      "sha256",
+      "2d1dbcff8fcbe45c13b6a930f77f5da66462b36efa2b9257be18d6fff9d6c021"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/energy_daily.csv": [
+      "sha256",
+      "367c1331b3e0dfe8fcccbee55a306fd90c225aec0129b205c742ca23d53a7a0e"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/grid_weights.csv": [
+      "sha256",
+      "0424323c052e77471ee16f48a13dc25eed4052558757ca34a6a96de296dcb3ee"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/hydraulic_weekly.csv": [
+      "sha256",
+      "be83917781a2886b85fd3d9833dd7f082617c7a223d3c56d8481e932eea468d3"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/municipal_capacity_2025.csv": [
+      "sha256",
+      "ac76b0f21979aca415488a2efb454d334bf42b55fc0a27803cda2208dfed1471"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/municipal_grid.csv": [
+      "sha256",
+      "35c20d29b49e92c85ed9e44f87af29c065ea8fc1403047544e2bbb462903d094"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/municipal_weather_capacity.csv": [
+      "sha256",
+      "30e27e50f4381fa8afc916ad6a05276ca98974d67d5f57958e2759dee7bfd1d3"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/municipality_month_voltage.csv": [
+      "sha256",
+      "a8a66b672ce025b47902c54568dbf20010625dc5b6ec99ef4d5181c667225f3c"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/outage_snapshots.csv": [
+      "sha256",
+      "500ecce5873fb46312fc228e799c7a3006fe322a1af3009553037f33935c8f9a"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/ren_monthly.csv": [
+      "sha256",
+      "6dcfd6b22538f23935666edb06c451b718eaffc97c9367a17f5b22c96ff92863"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/representatives.csv": [
+      "sha256",
+      "5c58750374b709d5cd739ee91506216313f45e8ecd97c3d8cdb5af6bcf1d00c2"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E1_monthly_audit.csv": [
+      "sha256",
+      "dc62788af0866ad5dd034fbfabb1cacb775dd484d1302ef2be2effa741bca266"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E1_net_import_decomposition.csv": [
+      "sha256",
+      "293fbdce7bcff23a26a31e1a207e56e7642d58e20938ed7070c19672a1793284"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E1_q1_summary.csv": [
+      "sha256",
+      "547a9ea2316bd96888bcfeef63b1a87e35a9727a53790fb901e24eaf3e43d89e"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E2_capacity_summary.csv": [
+      "sha256",
+      "c16e495253bff8ca9e010c27ca54060aeffc42f29d1c45d6b6caf14c83dac7a6"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E3_cluster_selection.csv": [
+      "sha256",
+      "2140738b262ad85e7dcef4dae36d827d5a1cd03198206cb81efbb0cd3b84382a"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E3_cluster_stability.csv": [
+      "sha256",
+      "1d5bb633755e5a8d0562f6d3b538929ba9a71e4ff343a161539c033eca77e010"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E3_exploratory_spearman.csv": [
+      "sha256",
+      "b50e5d785b99d7b958bbbf498cd30e06026409393253734f89aa44b58a652e2f"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E3_february_profile_consumption.csv": [
+      "sha256",
+      "c31ac17637032f4ac8461298b8cdb3a4f8fea417a99b52e6bb2fc4482acce20f"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E3_historical_summary.csv": [
+      "sha256",
+      "83e6ce121acd3ace93735bc67c660adee8256f12f5fbb8716b3d5c5c597902bf"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E3_profile_summary.csv": [
+      "sha256",
+      "e054b3226b3f3810c8ffac576f94ff93dfd57563ed10fe811f0db76a8f118e4b"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E4_event_summary.csv": [
+      "sha256",
+      "8f328f68b149da015c8262af14904f1eb70ba2c788dc3f5e75df492cb7024f93"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E4_model_sensitivity.csv": [
+      "sha256",
+      "a36130ef98cbb099cf529dbf17df046a9bc403057a6113c6a7fd084d8d3592f7"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E5_audit_daily_vs_hourly.csv": [
+      "sha256",
+      "bfa2c0359d22c3ed86b42a9f931ead283aac0ff84d602c28b77fd12e4d5b7ca3"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E5_daily_from_hourly.csv": [
+      "sha256",
+      "7998c52901f165af5020031b90d4d71424d10813dcc513e7751d0ab3fad3421d"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E5_duration_runs.csv": [
+      "sha256",
+      "27952159a57a4bb8aa8cd77d385ba4bdeba484fb143113042b6d3c568e2e3f6c"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E5_event_day_decomposition.csv": [
+      "sha256",
+      "3a1d5cac5597567215960be49404d91e79cb937c6101e4ad8fb4a518e4f9d45e"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E5_hydraulic_weekly.csv": [
+      "sha256",
+      "be83917781a2886b85fd3d9833dd7f082617c7a223d3c56d8481e932eea468d3"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E5_hydraulic_with_source.csv": [
+      "sha256",
+      "b11270d87617f84a93c9a5cbf19afeb68a4c1505c850f11d8ee7c41870fbb052"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E5_lag_overlap.csv": [
+      "sha256",
+      "df6fdc5995107dc08a98e3e1a5dc04983ff1ce5d232ea8a67c3c5b365d6dd648"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E5_physical_vs_ren_daily.csv": [
+      "sha256",
+      "a39cbdbd1ca9fe10f99e17d5fc318caa0ac505eec9a8b9eb0c01fd5b463bab9f"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E5_physical_vs_ren_hourly.csv": [
+      "sha256",
+      "656ee81402da0d2c7d085df6407155070cbea69638eae59f7464134aeb316c5e"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E5_reference_sensitivity.csv": [
+      "sha256",
+      "b1486191785f268049709589a8c8fbba1a730b27dbb0ffdbeb63b5e819443b33"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E5_simultaneity.csv": [
+      "sha256",
+      "c18340c9b526e610c76dba9077191ef83801f9fc4b78bfb701811a9723cb1ec4"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E5_temporal_resolution.csv": [
+      "sha256",
+      "fadcc7d8e7ab1192db3f4ad22f046fe2eae8ee86f589a395cab7d6bb85ac6f34"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E6_balanced_panel_coverage.csv": [
+      "sha256",
+      "b7215cf0d1ffe1ce74073c1052b7c88566308ddd131b9e1d645e0d4fdf478f3a"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E6_exclude_top_four.csv": [
+      "sha256",
+      "d0a44d2bd8ac7c07d0be58c0a33cf161824c3c6065d104e80807076a3cc4ae48"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E6_leave_one_district_out.csv": [
+      "sha256",
+      "5cf84d22a90db08c582f43d29cf5f08f5e66f23f2b73b03264af50dd5037ff7f"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E6_monthly_group_contrasts.csv": [
+      "sha256",
+      "6bc0e754617f71c7df2e27f3bdb5d560a671a027ce274b15602e178d4ca89ed7"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E6_normalization_sensitivity.csv": [
+      "sha256",
+      "2f5f8e9eb0733832258bcdce9c5ce96d05e473e27f9399ff32b87ab3a358bf19"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E6_outage_snapshots.csv": [
+      "sha256",
+      "500ecce5873fb46312fc228e799c7a3006fe322a1af3009553037f33935c8f9a"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E6_phase_summary.csv": [
+      "sha256",
+      "9fc1a868e7baac4265d1b1a6d39dc998c49471dabf0e1c29663a0ed48cceac55"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E6_placebo_rank.csv": [
+      "sha256",
+      "63e420f13fcdd053d14b5d6daf2641ec902aa07fdf7eea060488fba0ecc4c37e"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E6_profile_historical_adjustment.csv": [
+      "sha256",
+      "06ae4282b452c76db8dadd52ac2f9b27b8910bacec2dbfb2dca98172a5823595"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E6_top_four_municipalities.csv": [
+      "sha256",
+      "a603fec6184e02737848cd85a405e1b08ea8f6f551cc925db7de45eeb4ef13b3"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E6_trade_discrepancies.csv": [
+      "sha256",
+      "f3301bd8c17656c196f06376d00194b3a20df1fd2642176bcaec140a26fa28d3"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E7_cross_provider_audit.csv": [
+      "sha256",
+      "3bf025047ed1d3e05758d8a9a4c098806d5a7b13746496f229cb1dc4e8f2fbd3"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E7_empirical_error_band.csv": [
+      "sha256",
+      "adadc00603b5841a3b6097ea5abf9a438684fe998c446f5e49458aea3dc72c35"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E7_event_scores_all_models.csv": [
+      "sha256",
+      "e96929a6564aa5b0649708a3c39500ba444d06256ff405dc9fe5b04176e0b6df"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E7_extrapolation_audit.csv": [
+      "sha256",
+      "9bbec4a36d0a8d8c55a764e852039d813b55b4fb860305d27c5cf8eba67e7607"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E7_feature_group_ablation.csv": [
+      "sha256",
+      "89421400f0e0c8b149a584a1312b0219f2023df14c0889317d50bb0292265cd9"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E7_feature_group_ablation_by_year.csv": [
+      "sha256",
+      "e7f4e43517f3fb1fe602385a1f1323ae3cbdedbd6c3e9dc8018d1f023ac00c90"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E7_historical_event_context.csv": [
+      "sha256",
+      "f6cb9d5aefcb7f7fc0ed47ebd3284af6008480dae0998375bbc189ff0ca161f5"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E7_historical_event_context_all_models.csv": [
+      "sha256",
+      "9c37c851d87a8f1eb26cd94db37ee4ba348e4959e46d206a11632772a7d88cf4"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E7_historical_rolling6.csv": [
+      "sha256",
+      "b696a145fad77e7321a7b8df428279e2e91f09c10a6986838dac377d752c72cf"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E7_holdout_predictions.csv": [
+      "sha256",
+      "d262e9129b1506bdca79f159c897da944bec8e82347762cd8c0fb050029ce611"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E7_holdout_scores.csv": [
+      "sha256",
+      "c68b04cb741c3e60fb9a9ad1d85398388eea98d50094abb24b6f6ae0d47ec1e0"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E7_primary_holdout.csv": [
+      "sha256",
+      "3a09c3a526b2323273eef1db0aeb66fb2cd99e754fa1e4ea3cf58b92b07aa933"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E7_selected_models.csv": [
+      "sha256",
+      "eff81eda76e3632e3b44042c9b217d193b12e078fe7ff0b83570ce6f46632c2d"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E7_selected_phase_summary.csv": [
+      "sha256",
+      "0dace83c52c8d099e8f8e6b8ee313484f0f8b3d54140141cf6fb059cda314177"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E7_validation_by_year.csv": [
+      "sha256",
+      "7af48d41e15f6b72f81eb049ae78688204c98ce937dddc342ba44ab230e346f7"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E7_validation_predictions.csv": [
+      "sha256",
+      "dfedf8d7a3972f4e708aff330d9b0d3fced3f9b5dfb4615c230e1728e68ba717"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E7_validation_scores.csv": [
+      "sha256",
+      "14d008cdbbd4ef43c36980ec9c9d87fa3a11190718e26261945a5213729806c0"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E7_weather_reduction_audit.csv": [
+      "sha256",
+      "4b236f1602b54c8107384301fca21014ebc6d3be254e9e21c1061c3880fe9e9f"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E8_block_sensitivity.csv": [
+      "sha256",
+      "a437cd3bfb8ac1a1747a17a197a325864d02b355be415b9b00bb43574feeb074"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/E8_pre_bias_sensitivity.csv": [
+      "sha256",
+      "4c0ff196a9866abeface1f34d5447b50f7d0108780b5eb1421672614989b849e"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/results_source/source_registry.csv": [
+      "sha256",
+      "80ef7808ad94566f39e23d86ba3e9706f1c7d034acfc4eece7397f3d569c8c1e"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/selected_models.csv": [
+      "sha256",
+      "eff81eda76e3632e3b44042c9b217d193b12e078fe7ff0b83570ce6f46632c2d"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/shap/E7_original_analyze.py": [
+      "sha256",
+      "1fd843e31b1001ab7967322640bf4517d2b99225da6a6b439bda2fe42917bec6"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/shap/E7_original_requirements.txt": [
+      "sha256",
+      "eda7fc8ee3fdecc9af633f5511daeb9b356e97c5eccc94dc448c502b61b55083"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/shap/energy_daily.csv": [
+      "sha256",
+      "367c1331b3e0dfe8fcccbee55a306fd90c225aec0129b205c742ca23d53a7a0e"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/shap/holdout_predictions.csv": [
+      "sha256",
+      "d262e9129b1506bdca79f159c897da944bec8e82347762cd8c0fb050029ce611"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/shap/integrated_daily.csv": [
+      "sha256",
+      "97d737f94fc05566f9cd8ca5b984b8b4a23626535d5556f2616f8034f398ea99"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/shap/ren_capacity.csv": [
+      "sha256",
+      "447d744628a5bba5f3cf71423f7906db7e735ee6f1a4f64d2619ef37a898d71c"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/shap/ren_capacity_more.csv": [
+      "sha256",
+      "b3d08b672dab3ff1d32714d4a7e167a9ed77208f4d5f37c342dbb2a590f5d007"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/shap/selected_models.csv": [
+      "sha256",
+      "eff81eda76e3632e3b44042c9b217d193b12e078fe7ff0b83570ce6f46632c2d"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/shap/weather_daily.csv": [
+      "sha256",
+      "c89ec40b0d2401dd851894d634eed2221cf06b732ed0e118fda467d6215986c9"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/data/validation_predictions.csv": [
+      "sha256",
+      "dfedf8d7a3972f4e708aff330d9b0d3fced3f9b5dfb4615c230e1728e68ba717"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/declarations_draft.tex": [
+      "sha256",
+      "ab458d73598ff2e19de083b9432be7e78114a2f01fd8ed0ce4951142271d691f"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/discussion.tex": [
+      "sha256",
+      "c7faa754f3868b8249ba2c8195390f878d1a461d4e4bc6a9683c55a45876e74f"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig01_capacity_geography.pdf": [
+      "sha256",
+      "6a3d0a65b35ac7ba96548f633b9daa806346f467ce5c48c9e10f1de072dd48f2"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig01_capacity_geography.png": [
+      "sha256",
+      "843b4ce4761967e3043652cc5438e3a198cbd96ec970fe9cef587190cb9b2184"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig01_capacity_geography.svg": [
+      "sha256",
+      "37431dc96be61d076eee4e9c4f8804b7c23393c620981feaf0c0dcf2659d0391"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig02_historical_consumption.pdf": [
+      "sha256",
+      "aacc4043e53334fb30d19f6bc4dfa5d7d2ba676ed14cd198e1abab71fd122780"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig02_historical_consumption.png": [
+      "sha256",
+      "42cbd6258cf30f74135e8ce960a4b49b9d91430afc8be60a3fbbb1a24ad6c68c"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig02_historical_consumption.svg": [
+      "sha256",
+      "21493fcbe92a88271b923358d7f8a39a74b2758e1c8b1eda15ee328b2a35b676"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig03_event_context.pdf": [
+      "sha256",
+      "7494a2e1ef83d854127b67b30ebf2ebb3b06d4b70723abf5f2875e2971d37570"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig03_event_context.png": [
+      "sha256",
+      "bcdb4a70de179151aa730e9116155722af4c06dc7b67546b1c8cc266263dfe93"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig03_event_context.svg": [
+      "sha256",
+      "dfd4f9d681e9563f773e54d8f9530ae283a33f1173cae01803e3e49bdd51cfaa"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig04_methodological_framework.pdf": [
+      "sha256",
+      "7fa96d0f33df646badebd2a315fde5719d93233b40c809f9e5b1a14a1ff307e0"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig04_methodological_framework.png": [
+      "sha256",
+      "181245d024b0d425f4c3df2892a626d6d5a7da5bed7ff8fd683916cf85c0f5b5"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig04_methodological_framework.svg": [
+      "sha256",
+      "29f2a4608089c796739092605eebba099663a7a47712a3373dd53e8f9e50770b"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig05_weather_support.pdf": [
+      "sha256",
+      "c788e142c6b4237d74a05efbd77f7d8777d74c4cf47960f7e92b1d549509abc2"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig05_weather_support.png": [
+      "sha256",
+      "2064477e9387b48108c78ece92485e41b9488c23581d379c28f8a004694c5905"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig05_weather_support.svg": [
+      "sha256",
+      "7df6d9b813cd9d18d704cb5ee3bd3cc2c5cdf3c05f4b9e047023027ed2362735"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig06_validation_protocol.pdf": [
+      "sha256",
+      "be0346d6443c1b83b0b6437bd1c2a8b0cfbe8cbcd9f116b2899e8cd796605f91"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig06_validation_protocol.png": [
+      "sha256",
+      "ed49469c73c43cddefa6d6d2f407ed9c5c74cdf51002a77b2b198392ac61112e"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig06_validation_protocol.svg": [
+      "sha256",
+      "289667b2fb32dcabfdd2a556c846e134783ff5c17c6278ab0ffb5ea03883f43f"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig07_diagnostic_principles.pdf": [
+      "sha256",
+      "9b17b9900f991dad381e87592fbc7c04711f2eef1d68f685914818d8e7f4101c"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig07_diagnostic_principles.png": [
+      "sha256",
+      "a3ed2a8593ec1251c2c02a6ebd09c3563816bdc62e4328258d37a780055026d4"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig07_diagnostic_principles.svg": [
+      "sha256",
+      "a9e5a3352bd113eec45bc83999cf4450fb2de2b878a77bac043d9a3bd581b2b4"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig08_weather_profiles.pdf": [
+      "sha256",
+      "67bef9bfc3b475ad0ab681980e073820bdd2a1ebd36ae9a507a02e5a5eee381f"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig08_weather_profiles.png": [
+      "sha256",
+      "6254c02346a42b3e3a7283b2267cc7b5c2cfbc257637610f945bdc7101110bf1"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig08_weather_profiles.svg": [
+      "sha256",
+      "653ed0057d0b94b311e6af0cf3612e3833d29dba8f52a806fafe6c13ab5b3597"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig09_family_benchmark.pdf": [
+      "sha256",
+      "c933686e846488dba62351db540ee0ab7b946c652966626299c16bf37eb2b758"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig09_family_benchmark.png": [
+      "sha256",
+      "b2d519f93d4fed5ba38276842b5963803195d97288a0494b5f82ca359f00b969"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig09_family_benchmark.svg": [
+      "sha256",
+      "8d03eacdb0df66fec597cf4f42771c61d816f4d5357ce6161e92447b92a4db43"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig10_error_relevance.pdf": [
+      "sha256",
+      "ef50eb0f0f59a9bc53371b54ce8d09db5783158f31616533525005cedbbc6c5b"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig10_error_relevance.png": [
+      "sha256",
+      "e6509a229c56284886c2a7bc8cf99d44d25cc31a1fc56e9a708a0039ac78a81e"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig10_error_relevance.svg": [
+      "sha256",
+      "29146fbe811de1985e59a1937cf5fb7f2348824fad6ca0e67f8e39b2ab7797f5"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig10b_resource_response.pdf": [
+      "sha256",
+      "4bf15d9c1ad734173c76dcbdd899b4328f2308873aee356473102dd1ea7de9ae"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig10b_resource_response.png": [
+      "sha256",
+      "f13c54c0c3ab21268667de94d8af0bfba0c8bd08365edc51a14e809950f24737"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig10b_resource_response.svg": [
+      "sha256",
+      "f39a47cd83b7a8a84a0d92b522f477d84e921e41cd0fefd596599ec2e297df7d"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig11_generation_reference.pdf": [
+      "sha256",
+      "b1e64340c3678a407f7792dbfa0551f7d1345c553c48f5d49a7f68644fff045e"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig11_generation_reference.png": [
+      "sha256",
+      "779632f06f8f92499f13f7bfa8138ea21ef6cddb4b2586cfd5d926bbfc664f5e"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig11_generation_reference.svg": [
+      "sha256",
+      "7696be37f9235bdccd9795d9dd7ea2b9f8f21a5dfad0a600ebc228af2a8a35e2"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig12_temporal_overlap.pdf": [
+      "sha256",
+      "5493bcef19eaeb927b66160087a0b6bb5f8f60629f51fbc5183f7baf09a77bfa"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig12_temporal_overlap.png": [
+      "sha256",
+      "766ff400283b2e4e982f51b9386a738b6ba9e76a0aae7255538f669b577ee57d"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig12_temporal_overlap.svg": [
+      "sha256",
+      "c2ebd90e286c69e77eec5731e03ba7cafb25d88ff6173ff57a3b23d164bc5b30"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig13_hydraulic_context.pdf": [
+      "sha256",
+      "e0eae00d17e2d8a9de017a0a517924d6a93aa8ee4ccc3f1a4397f006b617a743"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig13_hydraulic_context.png": [
+      "sha256",
+      "68cbeaff6bc75f062ced86bcc196a7184b5456a24b26ad077188f49690a8c4ed"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig13_hydraulic_context.svg": [
+      "sha256",
+      "9c21fcd5da4bfc2800575e618b655ccc8ebd0bd77020c7b038ff4990a8cf70ac"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig14_national_restoration.pdf": [
+      "sha256",
+      "4428778e7fe78b91406717526d5bbcb379229289ed86dae99f9db55f2e708af4"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig14_national_restoration.png": [
+      "sha256",
+      "925d9795721097168a597c4b6a232c6782bf0c3d5236fb54da9ab770103d2888"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig14_national_restoration.svg": [
+      "sha256",
+      "5d2fb1636c6ab9a43cf58ee2f83c3487cbf2d09a4b7ac0943fbcbf65ad682450"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig15_municipal_recovery.pdf": [
+      "sha256",
+      "1c8d71c8c1fd7188a8875b15fe91e54a21e1bb5aec903de038eeafe6c4e25cc3"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig15_municipal_recovery.png": [
+      "sha256",
+      "ce7b3be0462d192ce7913346b0070f433ab95f406fbe180177877266d599d762"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig15_municipal_recovery.svg": [
+      "sha256",
+      "4cadaedbfa189ba6d8ed77b1e2a7cfb402626427946fa87cbfe6801da5db8ae0"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig16_robustness.pdf": [
+      "sha256",
+      "43c3335cf17d98bfbbd8b0dd5ea47e389a6d37e154767f43b35dd88fbad2519a"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig16_robustness.png": [
+      "sha256",
+      "2b9779ab8ff86ca58bea8a5390f9971e366da87b42d492bbe486040fa23d49a1"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig16_robustness.svg": [
+      "sha256",
+      "0f45efc82cc771e98ac6d6b4de63ff2f78e6c93ce5f0377605133d8f64f427ad"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig17_group_shapley.pdf": [
+      "sha256",
+      "d27e1326be87c22560407a80251a81a3c28a7b0fa3463af31276ad05a01aaf41"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig17_group_shapley.png": [
+      "sha256",
+      "ecda9361a73e818dd5833c0aece36b988200d2d737a2324d6bdcf18eeab04699"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/fig17_group_shapley.svg": [
+      "sha256",
+      "4d91db6b598f6f0214fc7b2a4dd03fc6e50ce9cd3c992846c475c1800e348d9d"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/figS_drift_diagnostics.pdf": [
+      "sha256",
+      "117d2f87d7204352f917bc6089047246a1db5c2a7fbb41773b3ef009a01005ce"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/figS_physical_sensitivity.pdf": [
+      "sha256",
+      "85f50709d1a7b0b99b2855cc4d06620780c0c96774a61a6a8412510d58463777"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/figS_shapley_waterfalls.pdf": [
+      "sha256",
+      "a890755b2c2883738d52f8a69c9c1797ab4f59d4a60a7d460a2548bfe68336d9"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/figS_shapley_waterfalls.png": [
+      "sha256",
+      "91878b749eaf7ef35e3171679683a12fee3430544727acffa36b107c4121c9a6"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/figures/figS_shapley_waterfalls.svg": [
+      "sha256",
+      "1a2aac1ed38ed24c40955ed880eac5a645f6ae893006183cfda60fa0c2413bba"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/main.aux": [
+      "sha256",
+      "687360d461276cd7bfef8959734c59fcea2b8193922f2753314999a64f14c0e2"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/main.bbl": [
+      "sha256",
+      "58eb53fbc9f3380bdd5ca4c154134420be405b65a4ef82c8f6ee835507aa984d"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/main.log": [
+      "sha256",
+      "4be411a2b3f049daf778d626381db33c7b4d4d8001ed6bf7411774a13e2cef04"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/main.out": [
+      "sha256",
+      "406adb76df4563f9fba04b86059aab5f34579cb820ca446a1aee9b6981b2e460"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/main.pdf": [
+      "sha256",
+      "3dc7435aea4345eeac6e5de1ca868bdc741ac9cabb4a76ae63b8ae10e2f1676e"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/main.spl": [
+      "sha256",
+      "d590dddcb10919aee7794372b1e2b59ccf120b2d69af70a9a9015809716e8644"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/main.tex": [
+      "sha256",
+      "893cfca7fa201fd9a2784242a7e2722f5ab6227b704516155cd63f65625e61a9"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/methods.tex": [
+      "sha256",
+      "13614592b3c464fc28eb98988502d08c3942000c24204365d42b0e68f6f3b9d2"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/model_families.tex": [
+      "sha256",
+      "60faad95c533125aac4fdd1177f14e1d4be8f522ce2ef9e4bac7f8061876f3af"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/originals_manifest.json": [
+      "sha256",
+      "12b1fd7525d273f8e9c234eb5dfad6075281f4c4626ecb7cfa61152c9b11ea42"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/originals_manifest_complete.json": [
+      "sha256",
+      "e6cb6973e84b0760089a537fd6ff65add14e3fe934c4254ea97eb94ef843809c"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/originals_manifest_discussion.json": [
+      "sha256",
+      "d915c107c8d66d2c246f2c52cfdb510ba438fbc000c94bffd8600e122a367139"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/originals_manifest_results.json": [
+      "sha256",
+      "df5226c0ce9646aa9f9f888f425f50c8908db9d371ed136ce7353b24e9a6bed0"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/references.bib": [
+      "sha256",
+      "8e935db772da1a909cd34502470e4ec61e3ad97cafc54bb1c7b3af2189b1f313"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results.tex": [
+      "sha256",
+      "90267074edc7729a4406e428ee24e8d65c579b18430e6653c5bfcac20a479c4b"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/02_observed_expected_extended.png": [
+      "sha256",
+      "779632f06f8f92499f13f7bfa8138ea21ef6cddb4b2586cfd5d926bbfc664f5e"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/02_observed_expected_extended.svg": [
+      "sha256",
+      "7696be37f9235bdccd9795d9dd7ea2b9f8f21a5dfad0a600ebc228af2a8a35e2"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/02_simultaneity.png": [
+      "sha256",
+      "766ff400283b2e4e982f51b9386a738b6ba9e76a0aae7255538f669b577ee57d"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/02_simultaneity.svg": [
+      "sha256",
+      "c2ebd90e286c69e77eec5731e03ba7cafb25d88ff6173ff57a3b23d164bc5b30"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/03_temporal_aggregation.png": [
+      "sha256",
+      "a37653548ab3a5e618b50441021e2e60a2267db1a7252e143a9b8aff960003f1"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/03_temporal_aggregation.svg": [
+      "sha256",
+      "af983fe2e55dc9ab964e6327d05bd93686c17ead3e85ae076029add42b0ff319"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/04_generation_decomposition.png": [
+      "sha256",
+      "bb40c2f7a2bb357f74dacae8ca6bcf1e240dc232e7544d2cec71e36765436110"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/04_generation_decomposition.svg": [
+      "sha256",
+      "30f98d4278002a64856a735741886099e87ee8f64d1fae3fcbc566c7a68a30b7"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/05_resource_response.png": [
+      "sha256",
+      "f13c54c0c3ab21268667de94d8af0bfba0c8bd08365edc51a14e809950f24737"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/05_resource_response.svg": [
+      "sha256",
+      "f39a47cd83b7a8a84a0d92b522f477d84e921e41cd0fefd596599ec2e297df7d"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_block_sensitivity.pdf": [
+      "sha256",
+      "f85798dde4e706c966adfd39b47d180c524323c34a1118ace3080ed7f3e03665"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_block_sensitivity.png": [
+      "sha256",
+      "bf970a42ebf456978d91f3dfe1d7b3fe0bcc2b27be0b0cc4dbd6cb93f3496516"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_block_sensitivity.svg": [
+      "sha256",
+      "6bb2c331e3b89b6d0f5030736fc1699494743f8b4d6695d4805513ddd70b6537"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_capacity_profiles.pdf": [
+      "sha256",
+      "dfb70c69a96be55cfff94e0200cc7b60179123a637591f71ae0c41c4c4a64e57"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_capacity_profiles.png": [
+      "sha256",
+      "517db79dafd3c51abf83017855134eeec2ee704e8b553a065924312f652980bd"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_capacity_profiles.svg": [
+      "sha256",
+      "a9465683bc0f52b4472e9f2ad09440bda909b13dc9bb5e56f40ed107c3272b8d"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_crossborder.pdf": [
+      "sha256",
+      "1c7fabd5d5b5c5be8bdab07f01594137386541034eb2540d2d8b6e4e8b6977fc"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_crossborder.png": [
+      "sha256",
+      "7aa7534e3e49abc58278f0ced0a7566ac410b88fd478082ada4e9ca582cfb84f"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_crossborder.svg": [
+      "sha256",
+      "54b40db210c272f410b41b42ddd6ae7b74362d04474704d5644913e6a5d40c53"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_feature_relevance.pdf": [
+      "sha256",
+      "0f29088207cec03fcea27f06b88641c920c07f9145d011a5e42ae17ff8fc1fc8"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_feature_relevance.png": [
+      "sha256",
+      "d930cafc8cb58b2457a17b00570d240c5a01c4b5339626f86b520b2ef31d8fac"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_feature_relevance.svg": [
+      "sha256",
+      "89ad395fb9e6772711269331dc29ce9d3528ee2b4e9c2effbbf417f72bacd236"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_february_placebos.pdf": [
+      "sha256",
+      "035b9c2f258170d630763ef44a58864b374773d93582508662947cc34671b547"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_february_placebos.png": [
+      "sha256",
+      "756e3941e5de27974253088b9904cdb92888904a52c2dc8dd0a82d4516c01682"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_february_placebos.svg": [
+      "sha256",
+      "b8ec733b1e4600fcd7fb54033e7a78cdefe3f4015e45def21919a70598cfbcc5"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_generation_context.pdf": [
+      "sha256",
+      "c889224afc7eb23e13663bebfb1c5e9381778f4bf7f7c3646e8086b60e40f5f1"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_generation_context.png": [
+      "sha256",
+      "93bc98f016a09dd7db234c2f44fdcbfed6f0f08ef88f57e4d4d5f69e30179d58"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_generation_context.svg": [
+      "sha256",
+      "ba93a3834f93f842587385739f9b22c72b0a77205ef8f4ba5620fd9f699db2c6"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_hourly_dispatch.pdf": [
+      "sha256",
+      "2b9bc411c0969fa30174581dcfe9713f4b8e5201a75e131ef8b90b37beba5523"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_hourly_dispatch.png": [
+      "sha256",
+      "cc0306637b70bc1d38c371b68f942ac683e40d6fe394e7744a271f06ca0bcb90"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_hourly_dispatch.svg": [
+      "sha256",
+      "e137b455a07dc2f6eebe1c81f7d91cb0b58fff181da2730776bc2dacfda4b101"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_initial_decomposition.pdf": [
+      "sha256",
+      "2b9ced3cff4750b8a34062d07ba228a9f14bd533db2e2d4bd424b28425dc23f4"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_initial_decomposition.png": [
+      "sha256",
+      "bb40c2f7a2bb357f74dacae8ca6bcf1e240dc232e7544d2cec71e36765436110"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_initial_decomposition.svg": [
+      "sha256",
+      "30f98d4278002a64856a735741886099e87ee8f64d1fae3fcbc566c7a68a30b7"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_municipal_history.pdf": [
+      "sha256",
+      "4a46c6454ddc70a0b292bd6967c65177a970cbc3cd59a398e1234737ff681a6a"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_municipal_history.png": [
+      "sha256",
+      "217d94d2a6e4214be57b91d595459626b71780173b0410deefd7709c426deefc"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_municipal_history.svg": [
+      "sha256",
+      "4f0e3ccf72d6aff043d5d2e5b740fee084208172411642e57cda62d5a7212550"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_residual_context.pdf": [
+      "sha256",
+      "f65511458db0f7a5ec120cf4617513d5ad2157d282f10d27b2de613bad081369"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_residual_context.png": [
+      "sha256",
+      "ec80d061a5f0202d84bd46d8e79959d79c141288158cf37491e482b9c70b5aab"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_residual_context.svg": [
+      "sha256",
+      "5f1c2c905085a02220afcc8df03b73ccdf631aa50dcb174103c7a36a3e9e4d7f"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_resource_response.pdf": [
+      "sha256",
+      "348d063864a9e5286a1ea9a4ebe18bc0d3e4a8d723931677dd2f7b2dcfa16de7"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_resource_response.png": [
+      "sha256",
+      "f13c54c0c3ab21268667de94d8af0bfba0c8bd08365edc51a14e809950f24737"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_resource_response.svg": [
+      "sha256",
+      "f39a47cd83b7a8a84a0d92b522f477d84e921e41cd0fefd596599ec2e297df7d"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_temporal_aggregation.pdf": [
+      "sha256",
+      "a02352a8f3f0b65c3ef1247f8216a643094f060eaa413079fa602345aa94c16e"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_temporal_aggregation.png": [
+      "sha256",
+      "a37653548ab3a5e618b50441021e2e60a2267db1a7252e143a9b8aff960003f1"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/results_figures/extra_temporal_aggregation.svg": [
+      "sha256",
+      "af983fe2e55dc9ab964e6327d05bd93686c17ead3e85ae076029add42b0ff319"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/scripts/build_preview_bibliography.py": [
+      "sha256",
+      "7a160306e38ecca3fb45a46f11e9f017d68e0ab148bcdb0fbe410b0b47060d69"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/scripts/context_figures.py": [
+      "sha256",
+      "6e901028a7e66a5eb746a6bf21ee0424a1c105b69f755ca9a64add34539bfed1"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/scripts/methods_figures.py": [
+      "sha256",
+      "5e8202e5c05bd68bab775999a04ac66bf22945789c15b258d958bf28d1ca7704"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/scripts/results_assembly.py": [
+      "sha256",
+      "e633de31820a51728e57293c575c3ce6fbcd293dde4278b270d932dd81726750"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/scripts/shap_diagnostic.py": [
+      "sha256",
+      "b8c9e5361fe733e1dcec5c7b77c9aade73c21ef78e9d256ee61f078e92cdfe9d"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/shap_methods.tex": [
+      "sha256",
+      "6115357e83c08716f592b9c221f9fce02fe627919b10a082aa8b04b3ec921be1"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/shap_results/audit.json": [
+      "sha256",
+      "73386508d1f15a0c4b66eed699dfc6f534ce4781aec8e61ed56153ca3e4f9a1a"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/shap_results/background_sensitivity.csv": [
+      "sha256",
+      "23a59cb32b2216355506351f53bb0aeba67854c2cfef4a54e8b4b99532ed4057"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/shap_results/daily_group_shapley.csv": [
+      "sha256",
+      "357c084ed804050c2584e04c6145d62205b8c24b1a89b99e8bf5307953f9f06d"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/shap_results/focal_days.csv": [
+      "sha256",
+      "8eb00489ad6235d82c9281feeb368cd5f0685babdf8a140b3345f4c866405770"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/shap_results/mean_absolute_attributions.csv": [
+      "sha256",
+      "dd0d7d3f142a23499a4c24cfbae2797e13ebde7c74c356f367062cd51a1997bf"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/shap_results/phase_summary.csv": [
+      "sha256",
+      "031bb02851ef9f4529180d3a29171cf1016c94fab01d7bed866731d1a0904dcc"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/shap_results.tex": [
+      "sha256",
+      "9ea75a454e90ac9a18d1aa47f746a042c2777676eb7c4bf321b5d04215df499b"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/supplement_targeted.aux": [
+      "sha256",
+      "63ad947983262589a08aea7374497db22c8be9a2fbdde767685ccd6342764bb6"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/supplement_targeted.log": [
+      "sha256",
+      "2b81a4ea0e94efdb862d08a121798b773831508e6784bae8a61afe916698c34c"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/supplement_targeted.out": [
+      "sha256",
+      "cb5293bcf1abdaa5ea269cf623342add9f3a3e7412a43f3c1ce8fb10cf4e008a"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/supplement_targeted.pdf": [
+      "sha256",
+      "1082caed546bb6a37fd05ce4b9e343b0ea9bc6e362f0a45616ec18d4b503ec56"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/supplement_targeted.tex": [
+      "sha256",
+      "935f03d11bfb309c5d57ff83c571152c259148d1393a3091f37f8f35db461929"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/tables/benchmark_rows.tex": [
+      "sha256",
+      "2fcd40f6953e53a45873295003cae147ccc09b705718007a79dff4b3c73f91ec"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/tables/event_rows.tex": [
+      "sha256",
+      "19d3327fe7b135d9b4943794dc296f601aa2ff98c2cb4b6f9ab244401195bf3f"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/tables/supplement_rows.tex": [
+      "sha256",
+      "6cb623db89e67dbb34c58ffb65307bbaa7c6933acd2e367990aeef3dcf24c1fa"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/PROTOCOL.md": [
+      "sha256",
+      "3f8f6d6af19a2c55fbcc981f8b4324ae01e6fc38758e7dd558c13e90e24b6407"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/README.md": [
+      "sha256",
+      "1133ebc77076c7e2f392e0a86c7987b5f17e6cca33ba40e91363a3606e14c6be"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/analyze.py": [
+      "sha256",
+      "522ae5ac8c748161901f18b8c7d20ea865723984c206d3dd948e73ded2125e78"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/collect_raw.py": [
+      "sha256",
+      "84cdce4346ec03800c06941c8999f8691508fa592ec09a51ea1cd90fe41c39ee"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/data/grid_weights.csv": [
+      "sha256",
+      "0424323c052e77471ee16f48a13dc25eed4052558757ca34a6a96de296dcb3ee"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/data/integrated_daily.csv": [
+      "sha256",
+      "97d737f94fc05566f9cd8ca5b984b8b4a23626535d5556f2616f8034f398ea99"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/data/primary_holdout.csv": [
+      "sha256",
+      "3a09c3a526b2323273eef1db0aeb66fb2cd99e754fa1e4ea3cf58b92b07aa933"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/data/representatives.csv": [
+      "sha256",
+      "5c58750374b709d5cd739ee91506216313f45e8ecd97c3d8cdb5af6bcf1d00c2"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/data/source_registry.csv": [
+      "sha256",
+      "660e4c9aa7ed357540e28f682381ba5ff52bf9939b4dbe758b63242a44c608cc"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/data/validation_predictions.csv": [
+      "sha256",
+      "dfedf8d7a3972f4e708aff330d9b0d3fced3f9b5dfb4615c230e1728e68ba717"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/data/wind100_daily.csv": [
+      "sha256",
+      "edd5314972933bb2ae758507a3b4e1f6a9c6d208618a2280e1bc5c190e8d250e"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/data/wind100_full_grid.jsonl": [
+      "sha256",
+      "d6ef37ae75df1d7b408212e38b352034c13990b6d08831798824d2e19ff8c6fc"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/data/wind100_transfer.jsonl": [
+      "sha256",
+      "ad97340ff5aba5d76e3ccf2d516d9ea4cb52121cf27a2c415aacf36410ee8220"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/figures/drift_diagnostics.pdf": [
+      "sha256",
+      "117d2f87d7204352f917bc6089047246a1db5c2a7fbb41773b3ef009a01005ce"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/figures/drift_diagnostics.png": [
+      "sha256",
+      "c8e19ba2cf345454d902387be6a095d6fe4934907429893fb3597626f9217e32"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/figures/physical_sensitivity.pdf": [
+      "sha256",
+      "85f50709d1a7b0b99b2855cc4d06620780c0c96774a61a6a8412510d58463777"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/figures/physical_sensitivity.png": [
+      "sha256",
+      "64d679fea9b939762cc90029266a07b6ac1a94e1ce6622405c540682a8ab062f"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/manuscript_integrity.txt": [
+      "sha256",
+      "e6be15f0ba957df830bd9c51f1761502c27541d129bd838c63b07f9a4777e4d8"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/manuscript_originals.json": [
+      "sha256",
+      "fc1c5aef2c8b65d920b6437f591d940aa348bf1f50938dcc9b1564c7961564ab"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/originals.json": [
+      "sha256",
+      "a9dd0645749a9b51f7b36d030fffbd0288ebee417faac2cc038cb5f259edd1c1"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/results/cusum_alarms.csv": [
+      "sha256",
+      "0e723ba4394ebdcf1126e4d5ac4c91df73d8102a150fd2367f1d810f9cfd068d"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/results/cusum_counts.csv": [
+      "sha256",
+      "1fbd0c56aefbe8f2863727174bba7d21f29b9c7ebc1f100d44324d03de808689"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/results/cusum_reference_month.csv": [
+      "sha256",
+      "81ed4bdc24982e5d7b14cfde3c94f3448b7428f06e02e2119881e7c3ffa483ed"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/results/cusum_reference_scale.csv": [
+      "sha256",
+      "6711bd741db855f35c4eca800cd4b2bfc6de99e89a0bc4946d458df705d2e66e"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/results/cusum_trace.csv": [
+      "sha256",
+      "8a28ed8788d2a586baddfabad606ba406f1ed6252a3efb6312137cf9c86e23c8"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/results/drift_phase_summary.csv": [
+      "sha256",
+      "baa6c4bfa59ba01123742a9c1c57baf533bb25fa47a0a95266b9c82e54389179"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/results/full_grid_daily.csv": [
+      "sha256",
+      "f5e65f0637d6a38e1c443d327bf6951c32e19105cec02c1e27aca78a7db79c28"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/results/historical_six_day_windows.csv": [
+      "sha256",
+      "81567f3e5bbba17bd6c82523495e57562989905109e3afffadba8d9bd7d16595"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/results/physical_calibration.csv": [
+      "sha256",
+      "0c749e4dac17fb621398e96eea3778dbc93f5730c7cc598f7ac5bfd4b650ab54"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/results/physical_phase_summary.csv": [
+      "sha256",
+      "5d9e34832c5cf656a6398e236391855feec1a60b2b4e762d5d8ce47b1c99556c"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/results/physical_predictions.csv": [
+      "sha256",
+      "b6c81064d1109d07c54347ee886cf8cc2168ae18ea6a50ff0c7a7e98e44811c7"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/results/physical_scores.csv": [
+      "sha256",
+      "7307a6e22596d024272b411b104430f620c07488115e3b5474629c8a1175624a"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/results/six_day_context.csv": [
+      "sha256",
+      "0d7be8fd5b38a7d9307b35627ce257e1b8e43058be16e7bb5208e28310dd5c2f"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/results/spatial_cutout_sensitivity.csv": [
+      "sha256",
+      "7570e2dac6a21593a6873b1511f1da901e544e57382faa98c1671246bfd1ee8d"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/results/transfer_audit.csv": [
+      "sha256",
+      "304c8fefaf121cea9f5f0a63a8eb98e8c72a14e7f3469f49d9ab9cde5edd88e0"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/run.log": [
+      "sha256",
+      "2aa3cdc96206e5f60b19461957f414acceab2d30c89993408fadfe07367e47b7"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_analysis/source_zip_integrity.txt": [
+      "sha256",
+      "162606d3bf52275d0da05d02abc8a1278f1ac0d46f791b4cc8b1f0f69d430652"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_methods.tex": [
+      "sha256",
+      "b047063d4269197d25c27f28b3994e242642a6140a82f40597ab15f471520484"
+    ],
+    "/mnt/data/Beyond_the_Storm_manuscript_targeted_revision/targeted_results.tex": [
+      "sha256",
+      "90751899333604fc1811f4682bd26695b527dc0614b1da4b42c523f80854ae88"
+    ],
+    "/mnt/data/Beyond_the_Storm_targeted_revision.zip": [
+      "sha256",
+      "9c24f5acda053fe02254bb4467adbe35f4d255282d95b24e8b0578d99de37504"
+    ],
+    "/mnt/data/Beyond_the_Storm_E9_highwind_drift.zip": [
+      "sha256",
+      "7fc7f0f4ff220f95c92b0014fc2eb149855af1b7d43f5c1cafd4ad6dc079d75e"
+    ],
+    "/mnt/data/dgeg-epc-2000-2025.xlsx": [
+      "sha256",
+      "07007d66af572861d42a779b692172ed9c6bf0392090d2c28f2c84102d98a2ca"
+    ],
+    "/mnt/data/CAOP_Continente_2025-gpkg.zip": [
+      "sha256",
+      "87cd67f4b1fbadf23d9324e6fb231ff05531e4db347af36ccc7c6cbabe3ecd1d"
+    ],
+    "/mnt/data/E_REDES_Coleta_e_Diagnostico_v1 1.zip": [
+      "sha256",
+      "74ac96499fd566384233a0a0f8345a13e3acc636149f5220b500f0c8dd854101"
+    ]
+  }
+}

@@ -1,0 +1,239 @@
+check,recalculated,archived_or_expected,abs_difference,tolerance,passed
+E1 monthly max absolute balance residual (GWh),1.0,1.0,0.0,1e-08,True
+E1 Q1 2023 total_generation,13094.0,13094.0,0.0,1e-08,True
+E1 Q1 2023 renewable,9850.0,9850.0,0.0,1e-08,True
+E1 Q1 2023 gas,2552.0,2552.0,0.0,1e-08,True
+E1 Q1 2023 net_import,1222.0,1222.0,0.0,1e-08,True
+E1 Q1 2023 consumption,13470.0,13470.0,0.0,1e-08,True
+E1 Q1 2024 total_generation,15051.0,15051.0,0.0,1e-08,True
+E1 Q1 2024 renewable,12485.0,12485.0,0.0,1e-08,True
+E1 Q1 2024 gas,1543.0,1543.0,0.0,1e-08,True
+E1 Q1 2024 net_import,-160.0,-160.0,0.0,1e-08,True
+E1 Q1 2024 consumption,13699.0,13699.0,0.0,1e-08,True
+E1 Q1 2025 total_generation,14132.0,14132.0,0.0,1e-08,True
+E1 Q1 2025 renewable,11565.0,11565.0,0.0,1e-08,True
+E1 Q1 2025 gas,1668.0,1668.0,0.0,1e-08,True
+E1 Q1 2025 net_import,1070.0,1070.0,0.0,1e-08,True
+E1 Q1 2025 consumption,14086.0,14086.0,0.0,1e-08,True
+E1 Q1 2026 total_generation,15232.0,15232.0,0.0,1e-08,True
+E1 Q1 2026 renewable,11937.0,11937.0,0.0,1e-08,True
+E1 Q1 2026 gas,2373.0,2373.0,0.0,1e-08,True
+E1 Q1 2026 net_import,493.0,493.0,0.0,1e-08,True
+E1 Q1 2026 consumption,14594.0,14594.0,0.0,1e-08,True
+municipal inventory,278.0,278.0,0.0,1e-08,True
+initial calamity group,59.0,59.0,0.0,1e-08,True
+E2 Wind calamity share (%),29.060837436081457,29.060837436081457,0.0,1e-08,True
+E2 Hydropower calamity share (%),9.406308188764555,9.406308188764555,0.0,1e-08,True
+E2 Solar PV calamity share (%),22.050918718902192,22.050918718902192,0.0,1e-08,True
+E5 hourly rows,288.0,288.0,0.0,1e-08,True
+E5 maximum balance closure (MW),28.5,28.5,0.0,1e-08,True
+E5 Kristin overlap fraction,0.15374594225183666,0.153746,5.7748163334592206e-08,1e-06,True
+E5 Kristin pooling identity,0.07899999999999974,0.07900000000000063,8.881784197001252e-16,1e-08,True
+E5 Bruna–Charles overlap fraction,0.5941973780274895,0.594197,3.7802748953374987e-07,1e-06,True
+E5 Bruna–Charles pooling identity,1.9690000000000012,1.9690000000000003,8.881784197001252e-16,1e-08,True
+E6 distinct months,69.0,69.0,0.0,1e-08,True
+E6 Baixa Tensão February gap pp,-5.254962077687141,-5.254962,7.768714116451747e-08,1e-06,True
+E6 Baixa Tensão Feb historical count <= observed,0.0,0.0,0.0,1e-08,True
+"E6 Muito Alta, Alta e Média Tensões February gap pp",-11.625518837383396,-11.625519,1.6261660462646432e-07,1e-06,True
+"E6 Muito Alta, Alta e Média Tensões Feb historical count <= observed",0.0,0.0,0.0,1e-08,True
+E6 balanced municipal observations,38157.0,38157.0,0.0,1e-08,True
+E6 Charles baseline reconstruction,0.0,0.0,0.0,1e-08,True
+E6 Charles positive load gap GWh,4.5,4.5,0.0,1e-08,True
+E6 Kristin baseline reconstruction,0.0,0.0,0.0,1e-08,True
+E6 Kristin positive load gap GWh,303.5,303.5,0.0,1e-08,True
+E7 validation rows,4338.0,4338.0,0.0,1e-08,True
+E7 evaluation rows,1638.0,1638.0,0.0,1e-08,True
+"E7 historical ('solar', 'Additive spline') MAE",0.31773370531187195,0.3177337053118719,5.551115123125783e-17,1e-08,True
+"E7 historical ('solar', 'Additive spline') RMSE",0.410157906146401,0.410157906146401,0.0,1e-08,True
+"E7 historical ('solar', 'CatBoost') MAE",0.30509410769353273,0.3050941076935327,5.551115123125783e-17,1e-08,True
+"E7 historical ('solar', 'CatBoost') RMSE",0.416949201352447,0.416949201352447,0.0,1e-08,True
+"E7 historical ('solar', 'MLP ensemble') MAE",0.4276707597729104,0.4276707597729104,0.0,1e-08,True
+"E7 historical ('solar', 'MLP ensemble') RMSE",0.6976911325891959,0.6976911325891959,0.0,1e-08,True
+"E7 historical ('solar', 'Random forest') MAE",0.2979161839204027,0.2979161839204027,0.0,1e-08,True
+"E7 historical ('solar', 'Random forest') RMSE",0.39183845677158863,0.3918384567715887,5.551115123125783e-17,1e-08,True
+"E7 historical ('solar', 'Resource linear') MAE",0.29862544969332855,0.2986254496933285,5.551115123125783e-17,1e-08,True
+"E7 historical ('solar', 'Resource linear') RMSE",0.37649320497749933,0.3764932049774994,5.551115123125783e-17,1e-08,True
+"E7 historical ('solar', 'Resource shape') MAE",0.3026672633965687,0.3026672633965687,0.0,1e-08,True
+"E7 historical ('solar', 'Resource shape') RMSE",0.3983672741494984,0.3983672741494984,0.0,1e-08,True
+"E7 historical ('solar', 'Ridge') MAE",0.2772258963296419,0.2772258963296418,1.1102230246251565e-16,1e-08,True
+"E7 historical ('solar', 'Ridge') RMSE",0.3608258689164703,0.3608258689164703,0.0,1e-08,True
+"E7 historical ('solar', 'Seasonal mean') MAE",0.9288548350050659,0.928854835005066,1.1102230246251565e-16,1e-08,True
+"E7 historical ('solar', 'Seasonal mean') RMSE",1.125164330915568,1.125164330915568,0.0,1e-08,True
+"E7 historical ('solar', 'XGBoost') MAE",0.3519694021077632,0.3519694021077632,0.0,1e-08,True
+"E7 historical ('solar', 'XGBoost') RMSE",0.46087671133870084,0.4608767113387008,5.551115123125783e-17,1e-08,True
+"E7 historical ('wind', 'Additive spline') MAE",1.2701226477083765,1.2701226477083765,0.0,1e-08,True
+"E7 historical ('wind', 'Additive spline') RMSE",1.6508259482824141,1.650825948282414,2.220446049250313e-16,1e-08,True
+"E7 historical ('wind', 'CatBoost') MAE",1.3063110740969963,1.3063110740969963,0.0,1e-08,True
+"E7 historical ('wind', 'CatBoost') RMSE",1.7490445139966235,1.7490445139966235,0.0,1e-08,True
+"E7 historical ('wind', 'MLP ensemble') MAE",1.5298667865821465,1.5298667865821467,2.220446049250313e-16,1e-08,True
+"E7 historical ('wind', 'MLP ensemble') RMSE",2.031633333777199,2.031633333777199,0.0,1e-08,True
+"E7 historical ('wind', 'Random forest') MAE",1.2136799391048587,1.2136799391048587,0.0,1e-08,True
+"E7 historical ('wind', 'Random forest') RMSE",1.619412831806613,1.619412831806613,0.0,1e-08,True
+"E7 historical ('wind', 'Resource linear') MAE",1.507506762940313,1.5075067629403127,2.220446049250313e-16,1e-08,True
+"E7 historical ('wind', 'Resource linear') RMSE",1.9174473175609412,1.9174473175609408,4.440892098500626e-16,1e-08,True
+"E7 historical ('wind', 'Resource shape') MAE",1.1874199017367444,1.1874199017367444,0.0,1e-08,True
+"E7 historical ('wind', 'Resource shape') RMSE",1.5463172241508392,1.5463172241508392,0.0,1e-08,True
+"E7 historical ('wind', 'Ridge') MAE",1.4284109150982294,1.4284109150982296,2.220446049250313e-16,1e-08,True
+"E7 historical ('wind', 'Ridge') RMSE",1.808482811422383,1.8084828114223832,2.220446049250313e-16,1e-08,True
+"E7 historical ('wind', 'Seasonal mean') MAE",4.475181263288288,4.475181263288288,0.0,1e-08,True
+"E7 historical ('wind', 'Seasonal mean') RMSE",5.341366884667607,5.341366884667607,0.0,1e-08,True
+"E7 historical ('wind', 'XGBoost') MAE",1.2901879453743836,1.2901879453743836,0.0,1e-08,True
+"E7 historical ('wind', 'XGBoost') RMSE",1.6909522189348773,1.6909522189348771,2.220446049250313e-16,1e-08,True
+"E7 2026 nonprovisional ('solar', 'Additive spline') MAE",0.4840168043252718,0.4840168043252716,1.6653345369377348e-16,1e-08,True
+"E7 2026 nonprovisional ('solar', 'Additive spline') RMSE",0.6237126147913008,0.6237126147913008,0.0,1e-08,True
+"E7 2026 nonprovisional ('solar', 'CatBoost') MAE",0.4982581309137635,0.4982581309137635,0.0,1e-08,True
+"E7 2026 nonprovisional ('solar', 'CatBoost') RMSE",0.6501830045772884,0.6501830045772884,0.0,1e-08,True
+"E7 2026 nonprovisional ('solar', 'MLP ensemble') MAE",0.5325640170631746,0.5325640170631747,1.1102230246251565e-16,1e-08,True
+"E7 2026 nonprovisional ('solar', 'MLP ensemble') RMSE",0.6877733217941147,0.6877733217941147,0.0,1e-08,True
+"E7 2026 nonprovisional ('solar', 'Random forest') MAE",0.4775917531032075,0.4775917531032074,1.1102230246251565e-16,1e-08,True
+"E7 2026 nonprovisional ('solar', 'Random forest') RMSE",0.6304243978854184,0.6304243978854183,1.1102230246251565e-16,1e-08,True
+"E7 2026 nonprovisional ('solar', 'Resource linear') MAE",0.5924958926693525,0.5924958926693524,1.1102230246251565e-16,1e-08,True
+"E7 2026 nonprovisional ('solar', 'Resource linear') RMSE",0.7786260339783736,0.7786260339783736,0.0,1e-08,True
+"E7 2026 nonprovisional ('solar', 'Resource shape') MAE",0.5361822073375839,0.5361822073375839,0.0,1e-08,True
+"E7 2026 nonprovisional ('solar', 'Resource shape') RMSE",0.7386168509506683,0.7386168509506683,0.0,1e-08,True
+"E7 2026 nonprovisional ('solar', 'Ridge') MAE",0.5129014879943147,0.5129014879943146,1.1102230246251565e-16,1e-08,True
+"E7 2026 nonprovisional ('solar', 'Ridge') RMSE",0.7039196597018959,0.7039196597018959,0.0,1e-08,True
+"E7 2026 nonprovisional ('solar', 'Seasonal mean') MAE",1.2042779940923267,1.2042779940923267,0.0,1e-08,True
+"E7 2026 nonprovisional ('solar', 'Seasonal mean') RMSE",1.4196559802047217,1.4196559802047215,2.220446049250313e-16,1e-08,True
+"E7 2026 nonprovisional ('solar', 'XGBoost') MAE",0.5306188118411076,0.5306188118411075,1.1102230246251565e-16,1e-08,True
+"E7 2026 nonprovisional ('solar', 'XGBoost') RMSE",0.67033072387376,0.6703307238737599,1.1102230246251565e-16,1e-08,True
+"E7 2026 nonprovisional ('wind', 'Additive spline') MAE",1.4218642248221856,1.4218642248221858,2.220446049250313e-16,1e-08,True
+"E7 2026 nonprovisional ('wind', 'Additive spline') RMSE",1.8567786126157955,1.8567786126157957,2.220446049250313e-16,1e-08,True
+"E7 2026 nonprovisional ('wind', 'CatBoost') MAE",1.3938806152060155,1.3938806152060157,2.220446049250313e-16,1e-08,True
+"E7 2026 nonprovisional ('wind', 'CatBoost') RMSE",1.730865892299421,1.730865892299421,0.0,1e-08,True
+"E7 2026 nonprovisional ('wind', 'MLP ensemble') MAE",1.639359408937118,1.6393594089371184,4.440892098500626e-16,1e-08,True
+"E7 2026 nonprovisional ('wind', 'MLP ensemble') RMSE",2.1085767698695297,2.10857676986953,4.440892098500626e-16,1e-08,True
+"E7 2026 nonprovisional ('wind', 'Random forest') MAE",1.4130973432165215,1.4130973432165217,2.220446049250313e-16,1e-08,True
+"E7 2026 nonprovisional ('wind', 'Random forest') RMSE",1.8425995303741767,1.842599530374177,2.220446049250313e-16,1e-08,True
+"E7 2026 nonprovisional ('wind', 'Resource linear') MAE",1.6640065350300657,1.664006535030066,2.220446049250313e-16,1e-08,True
+"E7 2026 nonprovisional ('wind', 'Resource linear') RMSE",2.1080851304737562,2.1080851304737567,4.440892098500626e-16,1e-08,True
+"E7 2026 nonprovisional ('wind', 'Resource shape') MAE",1.4449452419675886,1.444945241967588,6.661338147750939e-16,1e-08,True
+"E7 2026 nonprovisional ('wind', 'Resource shape') RMSE",1.8933501591170727,1.8933501591170725,2.220446049250313e-16,1e-08,True
+"E7 2026 nonprovisional ('wind', 'Ridge') MAE",1.5292531749317098,1.5292531749317098,0.0,1e-08,True
+"E7 2026 nonprovisional ('wind', 'Ridge') RMSE",2.0768552899402972,2.076855289940297,4.440892098500626e-16,1e-08,True
+"E7 2026 nonprovisional ('wind', 'Seasonal mean') MAE",5.016488021708413,5.016488021708413,0.0,1e-08,True
+"E7 2026 nonprovisional ('wind', 'Seasonal mean') RMSE",5.6621346588626205,5.6621346588626205,0.0,1e-08,True
+"E7 2026 nonprovisional ('wind', 'XGBoost') MAE",1.3944503008887679,1.394450300888768,2.220446049250313e-16,1e-08,True
+"E7 2026 nonprovisional ('wind', 'XGBoost') RMSE",1.7897855629413462,1.7897855629413462,0.0,1e-08,True
+E7 wind Bruna-Charles energy residual,-12.855223706374316,-12.855223706374304,1.2434497875801753e-14,1e-08,True
+E7 wind Bruna-Charles observed,461.707,461.707,0.0,1e-08,True
+E7 wind Kristin energy residual,-69.65250556119689,-69.65250556119692,2.842170943040401e-14,1e-08,True
+E7 wind Kristin observed,503.80100000000004,503.801,5.684341886080802e-14,1e-08,True
+E8 wind all-pre-days adjusted GWh,-63.410951970569265,-63.4109519705693,3.552713678800501e-14,1e-08,True
+E7 solar Bruna-Charles energy residual,-1.4166018167167345,-1.4166018167167358,1.3322676295501878e-15,1e-08,True
+E7 solar Bruna-Charles observed,44.468,44.468,0.0,1e-08,True
+E7 solar Kristin energy residual,-14.917240048123675,-14.917240048123675,0.0,1e-08,True
+E7 solar Kristin observed,31.622,31.622,0.0,1e-08,True
+E8 solar all-pre-days adjusted GWh,-7.967867687989915,-7.967867687989915,0.0,1e-08,True
+SHAP rows,712.0,712.0,0.0,1e-08,True
+SHAP closure max GWh,2.4868995751603507e-14,0.0,2.4868995751603507e-14,1e-10,True
+snapshot E1_monthly_audit.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E1_monthly_audit.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E1_q1_summary.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E1_q1_summary.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E1_net_import_decomposition.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E1_net_import_decomposition.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E3_historical_summary.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E3_historical_summary.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E3_profile_summary.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E3_profile_summary.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E3_cluster_selection.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E3_cluster_selection.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E3_cluster_stability.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E3_cluster_stability.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E3_february_profile_consumption.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E3_february_profile_consumption.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E3_exploratory_spearman.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E3_exploratory_spearman.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E4_event_summary.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E4_event_summary.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E4_model_sensitivity.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E4_model_sensitivity.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E5_event_day_decomposition.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E5_event_day_decomposition.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E5_simultaneity.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E5_simultaneity.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E5_reference_sensitivity.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E5_reference_sensitivity.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E5_temporal_resolution.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E5_temporal_resolution.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E5_lag_overlap.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E5_lag_overlap.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E5_duration_runs.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E5_duration_runs.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E5_physical_vs_ren_daily.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E5_physical_vs_ren_daily.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E5_physical_vs_ren_hourly.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E5_physical_vs_ren_hourly.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E5_daily_from_hourly.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E5_daily_from_hourly.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E5_audit_daily_vs_hourly.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E5_audit_daily_vs_hourly.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E5_hydraulic_with_source.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E5_hydraulic_with_source.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E6_normalization_sensitivity.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E6_normalization_sensitivity.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E6_phase_summary.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E6_phase_summary.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E6_monthly_group_contrasts.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E6_monthly_group_contrasts.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E6_placebo_rank.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E6_placebo_rank.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E6_leave_one_district_out.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E6_leave_one_district_out.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E6_exclude_top_four.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E6_exclude_top_four.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E6_profile_historical_adjustment.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E6_profile_historical_adjustment.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E6_top_four_municipalities.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E6_top_four_municipalities.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E6_trade_discrepancies.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E6_trade_discrepancies.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E6_balanced_panel_coverage.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E6_balanced_panel_coverage.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E7_validation_scores.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E7_validation_scores.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E7_holdout_scores.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E7_holdout_scores.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E7_validation_by_year.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E7_validation_by_year.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E7_validation_predictions.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E7_validation_predictions.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E7_holdout_predictions.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E7_holdout_predictions.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E7_event_scores_all_models.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E7_event_scores_all_models.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E7_selected_phase_summary.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E7_selected_phase_summary.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E7_primary_holdout.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E7_primary_holdout.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E7_historical_event_context.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E7_historical_event_context.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E7_historical_event_context_all_models.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E7_historical_event_context_all_models.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E7_historical_rolling6.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E7_historical_rolling6.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E7_feature_group_ablation.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E7_feature_group_ablation.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E7_feature_group_ablation_by_year.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E7_feature_group_ablation_by_year.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E7_weather_reduction_audit.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E7_weather_reduction_audit.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E7_cross_provider_audit.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E7_cross_provider_audit.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E7_extrapolation_audit.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E7_extrapolation_audit.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E7_empirical_error_band.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E7_empirical_error_band.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E7_selected_models.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E7_selected_models.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E8_block_sensitivity.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E8_block_sensitivity.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E8_pre_bias_sensitivity.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E8_pre_bias_sensitivity.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E2_capacity_summary.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E2_capacity_summary.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E5_hydraulic_weekly.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E5_hydraulic_weekly.csv archived match,1.0,1.0,0.0,1e-08,True
+snapshot E6_outage_snapshots.csv registry hash,1.0,1.0,0.0,1e-08,True
+snapshot E6_outage_snapshots.csv archived match,1.0,1.0,0.0,1e-08,True
